@@ -2,7 +2,7 @@
 
 |**id**|**Nombre**|**Resumen**|**Responsable**|**Sprint**|
 | :- | :- | :- | :- | :- |
-|HU01|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan|-| -|
+|[HU01](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/HU01)|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan|-| -|
 |HU02|Consultar la información detallada de un album|Como usuario visitante quiero ver el detalle de un album para ampliar la información sobre el| -| -|
 |HU03|Consultar el listado de artistas|Como usurion visitante quiero ver el listado de artistas para escoger los que más me interesan| -| -|
 |HU04|Consultar la información detallada de un artista|Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre el|- |- |
