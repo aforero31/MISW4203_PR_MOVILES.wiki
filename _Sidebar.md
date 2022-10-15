@@ -2,7 +2,7 @@
 ---------
 #### Inception
 * [Registro y contrato](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Registro-y-contrato)
-* [Backlog]
+* [Backlog](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Backlog-MVP)
 
 ---------
 #### Sprint 1
