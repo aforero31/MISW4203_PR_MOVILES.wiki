@@ -33,9 +33,6 @@ Corresponden a acciones concretas a las que es posible hacer seguimiento y frent
 |**Medios de comunicación a emplear**|<p>- Grupo en WhatsApp – Comunicación frecuente con el grupo.</p><p>- Grupo Slack – Comunicación con tutor – docente – equipo.</p><p>- Reunión Google Meet – Encuentro sincrónico del grupo.</p><p>- Carpeta compartida en nube – Almacenamiento de documentos para las actividades de equipo.</p>|
 |**Momentos de encuentro**|<p>- Reunión de seguimiento jueves 20:30</p><p>- Reunión de trabajo en equipo sábado 15:00</p><p>- Reunión entrega domingo 16:00</p>|
 |**Toma de decisiones**|<p>- Decisiones críticas - durante las reuniones anteriores</p> <p>- Decisiones no críticas - grupo de WhatsApp</p>|
-|**Definición de roles**|<p>- Scrum Master - Desarrollador: César Alfonso Solano</p> <p>- Product Owner - Desarrollador: Marlon Agón Florez</p> 
-<p>- Desarrollador: Anderson Castiblanco </p> <p>- Desarrolladora: Lucía Forero</p>|
-|**Colaboración**|
-<p>- Para la integración de los desarrollos se usará Gitflow </p> 
-<p>- Para algunas HUs y tareas se coordinará programación entre pares </p>|
+|**Definición de roles**|<p>- Scrum Master - Desarrollador: César Alfonso Solano</p> <p>- Product Owner - Desarrollador: Marlon Agón Florez</p><p>- Desarrollador: Anderson Castiblanco </p><p>- Desarrolladora: Lucía Forero</p>|
+|**Colaboración**| <p>- Para la integración de los desarrollos se usará Gitflow </p><p>- Para algunas HUs y tareas se coordinará programación entre pares </p>|
 |**División del trabajo**|<p>- Las historias de usuario se asignarán a cada integrante del equipo, al igual que las tareas. Está asignación se hará por consenso y de acuerdo a las habilidades de cada integrante</p>|
