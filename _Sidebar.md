@@ -3,7 +3,7 @@
 #### Inception
 * [Registro y contrato](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Registro-y-contrato)
 * [Backlog](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Backlog-MVP)
-* Reunión semanal
+* [Reuniones semanales](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Reuniones-Semanales)
 
 ---------
 #### Sprint 1
