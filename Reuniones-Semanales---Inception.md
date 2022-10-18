@@ -36,12 +36,12 @@ Reunión a través de meet
 * Anderson Castiblanco Prieto 
 
 ### Objetivos
-Definir y estimar HU base
-Definir la velocidad del equipo
-Estimar las HU's del backlog
-Documentar las tareas en el tablero
+* Definir y estimar HU base
+* Definir la velocidad del equipo
+* Estimar las HU's del backlog
+* Documentar las tareas en el tablero
 
-### 
+### Actividades/Definiciones
 * Se define planning poker para estimación
 * Se define la HU02 como historia base y se estima en 5 PH
 * Las historias HU01 a Hu06 (listados/detalles) se estiman en 5 PH
