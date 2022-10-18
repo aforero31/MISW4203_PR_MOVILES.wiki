@@ -23,3 +23,31 @@ Definir las reglas, acuerdo de trabajo para el curso y asignar tareas para el sp
 
 ### Próxima reunión
 Lunes 17 de octubre 2022.
+
+
+# Semana 2
+## Acta reunión - 17 octubre 2022
+Reunión a través de meet
+
+### Asistentes
+* Ana Lucia Forero Neme 
+* Cesar Alfonso Solano Ruíz 
+* Marlon Mauricio Agón Flórez
+* Anderson Castiblanco Prieto 
+
+### Objetivos
+Definir y estimar HU base
+Definir la velocidad del equipo
+Estimar las HU's del backlog
+Documentar las tareas en el tablero
+
+### 
+* Se define planning poker para estimación
+* Se define la HU02 como historia base y se estima en 5 PH
+* Las historias HU01 a Hu06 (listados/detalles) se estiman en 5 PH
+* Las HU07 y HU08 se estiman en 8 PH
+
+
+
+### Próxima reunión
+Lunes 24 de octubre 2022.
