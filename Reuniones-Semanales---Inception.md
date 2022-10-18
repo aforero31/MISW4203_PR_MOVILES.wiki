@@ -44,7 +44,7 @@ Reunión a través de Google Meet
 ### Actividades realizadas
 * Se define planning poker para estimación
 * Se define la HU02 como historia base y se estima en 5 PH
-* Se calcula la velocidad del equipo en 16 PH [Cálculo Velocidad](https://uniandes-my.sharepoint.com/:x:/r/personal/a_foreron_uniandes_edu_co/Documents/IS-Moviles/CalculoVelocidad.xlsx?d=w34d6d6282ebd43179692bb5a898e0c48&csf=1&web=1&e=2Mz01h)
+* Se calcula la [velocidad del equipo](https://uniandes-my.sharepoint.com/:x:/r/personal/a_foreron_uniandes_edu_co/Documents/IS-Moviles/CalculoVelocidad.xlsx?d=w34d6d6282ebd43179692bb5a898e0c48&csf=1&web=1&e=2Mz01h) en 16 PH
 * Se estiman las historias HU01 a Hu06 (listados/detalles) en 5 PH
 * Se estiman las HU07 y HU08 en 8 PH
 * Se definen las siguientes actividades por HU: Implementar View, Implementar ViewModel, Implementar Model, Test E2E y Test Fragmentación
