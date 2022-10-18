@@ -41,15 +41,15 @@ Reunión a través de meet
 * Estimar las HU's del backlog
 * Documentar las tareas en el tablero
 
-### Actividades/Definiciones
+### Actividades realizadas
 * Se define planning poker para estimación
 * Se define la HU02 como historia base y se estima en 5 PH
 * Se calcula la velocidad del equipo en 16 PH
-* Las historias HU01 a Hu06 (listados/detalles) se estiman en 5 PH
-* Las HU07 y HU08 se estiman en 8 PH
+* Se estiman las historias HU01 a Hu06 (listados/detalles) en 5 PH
+* Se estiman las HU07 y HU08 en 8 PH
 * Se definen las siguientes actividades por HU: Implementar View, Implementar ViewModel, Implementar Model, Test E2E y Test Fragmentación
-* Se incluyen las tareas relacionadas con la pantalla inicial en la HU01
-* Se crean los las tareas como issues en el tablero son sus respectivos responsables, milestones y labels
+* Se definen las tareas relacionadas con la pantalla inicial en la HU01
+* Se crean las tareas como issues en el tablero son sus respectivos responsables, milestones y labels
 
 
 ### Próxima reunión
