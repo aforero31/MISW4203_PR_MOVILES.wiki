@@ -10,29 +10,29 @@
 #### Sprint 1
 * [Diseño Arquitectónico](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint1-Arquitectura)
 * [Estrategia de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint1-Estrategia-Pruebas)
-* [Artefacto de Pruebas - Inventario](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint1-Inventario)
-* [Artefacto de Pruebas - Scripts Expresso](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint1-Expresso)
-* [Artefacto de Pruebas - Reporte Defectos](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint1-Defectos)
+* [Inventario de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint1-Inventario)
+* [Scripts Expresso](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint1-Expresso)
+* [Reporte Defectos](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint1-Defectos)
 * [Retrospectiva](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint1-Retrospectiva)
 
 ---------
 #### Sprint 2
-* [Diseño Arquitectónico]
-* [Estrategia de Pruebas]
-* [Artefacto de Pruebas - Inventario]
-* [Artefacto de Pruebas - Scripts Expresso]
-* [Artefacto de Pruebas - Reporte Defectos]
-* [Artefacto de Pruebas - Análisis Desempeño]
-* [Retrospectiva]
+* [Diseño Arquitectónico](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Arquitectura)
+* [Estrategia de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Estrategia-Pruebas)
+* [Inventario de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Inventario)
+* [Scripts Expresso](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Expresso)
+* [Reporte Defectos](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Defectos)
+* [Análisis Desempeño](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Performance)
+* [Retrospectiva](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Retrospectiva)
 
 ---------
 #### Sprint 3
-* [Diseño Arquitectónico]
-* [Estrategia de Pruebas]
-* [Artefacto de Pruebas - Inventario]
-* [Artefacto de Pruebas - Scripts Expresso]
-* [Artefacto de Pruebas - Pruebas Reconocimiento/Exploración]
-* [Artefacto de Pruebas - Revisión Accesibilidad]
-* [Artefacto de Pruebas - Reporte Defectos]
-* [Artefacto de Pruebas - Análisis Desempeño]
-* [Retrospectiva]
+* [Diseño Arquitectónico](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Arquitectura)
+* [Estrategia de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Estrategia-Pruebas)
+* [Inventario de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Inventario)
+* [Scripts Expresso](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Expresso)
+* [Reporte Defectos](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Defectos)
+* [Análisis Desempeño](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Performance)
+* [Pruebas Reconocimiento/Exploración](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Reconocimiento)
+* [Revisión Accesibilidad](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Accesibilidad)
+* [Retrospectiva](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Retrospectiva)
