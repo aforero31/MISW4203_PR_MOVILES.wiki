@@ -22,7 +22,7 @@ Corresponden a acciones concretas a las que es posible hacer seguimiento y frent
 
 **Metodología de trabajo**
 
-`	`Corresponde a la gestión del equipo para alcanzar los propósitos
+Corresponde a la gestión del equipo para alcanzar los propósitos
 
 |**Ítem**|**Descripción**|
 | :- | :- |
