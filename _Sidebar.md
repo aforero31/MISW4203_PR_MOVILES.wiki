@@ -6,6 +6,7 @@
 * [Backlog](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Backlog-MVP)
 * [Tablero Tareas](https://github.com/users/aforero31/projects/1)
 * [Mockup](https://www.figma.com/proto/iiNW2Tyj5PDqnA1fm0Xjp7/Vinilos?node-id=52%3A5&scaling=scale-down&page-id=6%3A2)
+* [Retrospectiva](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Inception-Retrospectiva)
 
 ---------
 #### Sprint 1
