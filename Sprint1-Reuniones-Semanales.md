@@ -18,7 +18,7 @@ Reunión a través de meet
 * Se revisan los componentes de la arquitectura MVVM para las historias del primer sprint.
 * Se realiza la planeación, asignando las respectivas tareas de las historias definidas para el primer sprint.
 * Se revisan los criterios que debemos cumplir y los aspectos que demos tener en cuenta con cada HU 
-* Se define reunión de programación en pares para el sábado a las 10AM.
+* Se define reunión de programación en pares para el domingo a las 4PM.
 
 ### Próxima reunión
 Lunes 31 de octubre 2022.
