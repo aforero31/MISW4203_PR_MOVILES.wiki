@@ -17,6 +17,7 @@ Reunión a través de meet
 * Se definen los compromisos y acciones de mejora.
 * Se revisan los componentes de la arquitectura MVVM para las historias del primer sprint.
 * Se realiza la planeación, asignando las respectivas tareas de las historias definidas para el primer sprint.
+* Se revisan los criterios que debemos cumplir y los aspectos que demos tener en cuenta con cada HU 
 * Se define reunión de programación en pares para el sábado a las 10AM.
 
 ### Próxima reunión
