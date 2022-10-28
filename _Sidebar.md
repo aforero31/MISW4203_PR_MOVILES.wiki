@@ -19,6 +19,7 @@
 
 ---------
 #### Sprint 2
+* [Reuniones semanales](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Reuniones-Semanales)
 * [Diseño Arquitectónico](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Arquitectura)
 * [Estrategia de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Estrategia-Pruebas)
 * [Inventario de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Inventario)
@@ -29,6 +30,7 @@
 
 ---------
 #### Sprint 3
+* [Reuniones semanales](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Reuniones-Semanales)
 * [Diseño Arquitectónico](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Arquitectura)
 * [Estrategia de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Estrategia-Pruebas)
 * [Inventario de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Inventario)
