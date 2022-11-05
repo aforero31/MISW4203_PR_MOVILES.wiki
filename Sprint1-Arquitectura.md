@@ -1,9 +1,12 @@
 # Diseño Arquitectónico
 
-## Patrón de diseño
+## Patrón de arquitectura MVVM
 
-* Arquitectura de software: MVVM
-* Patrones de diseño: Repository, Service Adapter
+La aplicación se implementa bajo los lineamientos del patrón de arquitectura Model View ViewModel con el propósito de separar las responsabilidades y facilitar el mantenimiento de la misma.
+
+## Patrones de diseño: Repository, Service Adapter
+
+Para el acceso al API Rest y toda la lógica relacionada, se implementa el patrón de diseño Service Adapter y para el acceso a la capa Model y la lógica de negocio, además del manejo de los escenarios online/offline, se implementa el patrón de diseño Repository.
 
 ![Moviles drawio](https://user-images.githubusercontent.com/98658496/198908523-5fd6f26c-16a8-4312-b97a-25b18822ceac.png)
 
