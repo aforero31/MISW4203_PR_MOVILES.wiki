@@ -54,7 +54,7 @@ Durante este primer sprint, la distribución de esfuerzo se enfoca en la ejecuci
 | :- | :- | :- |
 | 1 | 2h | Revisar codelabs/tutoriales herramienta Espresso |
 | 1 | 1h | Configurar emuladores Lollipop (API-22), Marshmallow (API-23), Nougat (API-25), Oreo (API-27), Pie (API-8) y Tiramisu (API-33) |
-| 2 | 1h | Ejecutar pruebas E2E manuales para las historias de usuario del sprint |
+| 2 | 1h | Ejecutar pruebas E2E manuales para las historias de usuario del sprint. Nota: cada ingeniero de pruebas utilizará un emulador diferente para garantizar pruebas de fragmentación en 4 versiones diferentes |
 | 2 | 2h | Implementar pruebas E2E para las historias de usuario del sprint |
 | 2 | 1h | Ejecutar pruebas E2E para las historias de usuario del sprint |
 | 2 | 1h | Analizar y dcoumentar resultados de las pruebas |
