@@ -1,6 +1,6 @@
 # Aplicación bajo pruebas
 
-|**Nombre**|**Vinilos Mobile **|
+|Nombre|Vinilos Mobile|
 | :- | :- |
 |Versión | 0.9.0 |
 |Descripción | Versión para dispositivos móviles de la aplicación Vinilos de la empresa The Software Design Company. Utiliza un API Rest ya implementada con las funcionalidades de la versión web de Vinilos. |
@@ -47,7 +47,7 @@ No aplica para este presupuesto.
 
 Durante este primer sprint, la distribución de esfuerzo se enfoca en la ejecución de pruebas de nivel de sistema, priorizando pruebas de extremo a extremo, tanto manuales como automatizadas, directamente en los emuladores configurados en las máquinas de cada desarrollador.
 
-### Distribución de horas por persona 
+### Distribución de horas por ingeniero
 32 horas totales, distribuidas en 4 horas semanales durante 2 semanas
 
 |**Semana**|**Duración**|**Actividad**|
