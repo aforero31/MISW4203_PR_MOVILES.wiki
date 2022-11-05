@@ -1,4 +1,11 @@
-# Estrategia de pruebas
+# Aplicación bajo pruebas
+
+|**Recurso**|**Características**|**Cantidad**|
+| :- | :- | :- |
+|** Nombre **| Vinilos Mobile |
+|** Versión **| 0.9.0 |
+|** Descripción **| Versión para dispositivos móviles de la aplicación Vinilos de la empresa The Software Design Company. Utiliza un API Rest ya implementada con las funcionalidades de la versión web de Vinilos. |
+|** Funcionalidades **| Durante el primer sprint de desarrollo de la aplicación se implementan las siguientes historias de usuario: Consultar catálogo de álbumes, Consultar información detallada de un album y Consultar el listado de artistas|
 
 ## Objetivos
 * Ejecutar pruebas de extremo a extremo manuales de enfoque funcional positivo para validar las HU implementadas en el primer sprint.
@@ -24,7 +31,7 @@ Finalización:  06/11/2022
 | :- | :- | :- |
 |Laptop Lenovo | AMD Ryzen 7 1.8GHz, 16GB RAM, 480GB SDD | 1 |
 |Laptop Lenovo | Intel(R) Core(TM) i5-10400, 32GB RAM, 500GB SDD | 1 |
-|Laptop Lenovo | 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz | 16GB RAM, 480GB SDD | 1 |
+|Laptop Lenovo | 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz, 16GB RAM, 480GB SDD | 1 |
 |MacBook Pro | Procesador 2,6 GHz 6-core Intel Core i7, Memoria 16GB, 500GB SSD | 1 |
 
 ### Recursos Económicos para la contratación de servicios/personal:
@@ -43,11 +50,9 @@ Durante este primer sprint, la distribución de esfuerzo se enfoca en la ejecuci
 ### Distribución de horas por persona (32 horas totales, distribuidas en 4 horas semanales durante 2 semanas):
 
 ### Semana 1
-2h	Revisión codelabs/tutoriales herramienta Espresso
-2h	Ejecución pruebas iniciales de extremo a extremo
-4h	Análisis y documentación de resultados
+* 2h	Revisión codelabs/tutoriales herramienta Espresso
 
 ### Semana 2
-4h	Implementación pruebas de extremo a extremo para las historias de usuario del sprint
-1h	Ejecución pruebas extremo a extremo 
-1h	Análisis y documentación de resultados
+* 4h	Implementación pruebas de extremo a extremo para las historias de usuario del sprint
+* 1h	Ejecución pruebas extremo a extremo para las historias de usuario del sprint
+*1h	Análisis y documentación de resultados
