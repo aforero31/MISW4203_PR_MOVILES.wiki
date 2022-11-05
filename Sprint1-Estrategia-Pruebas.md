@@ -6,6 +6,12 @@
 |Descripción | Versión para dispositivos móviles de la aplicación Vinilos de la empresa The Software Design Company. Utiliza un API Rest ya implementada con las funcionalidades de la versión web de Vinilos. |
 | Funcionalidades | Durante el primer sprint de desarrollo de la aplicación se implementan las siguientes historias de usuario: Consultar catálogo de álbumes, Consultar información detallada de un album y Consultar el listado de artistas |
 
+## Arquitectura
+
+Teniendo en cuenta el atributo de calidad facilidad de modificación, apoyando la separación de responsabilidades, la aplicación esta implementada siguiendo el patrón de arquitectura MVVM, además de los patrones Repository y Service Adapter, este último para encapsular la lógica relacionada con el API Rest.
+
+![image](https://user-images.githubusercontent.com/98719877/200141745-a7f03a95-180e-4b71-a8eb-c9afa50ce090.png)
+
 ## Objetivos
 * Ejecutar pruebas de extremo a extremo manuales de enfoque funcional positivo para validar las HU implementadas en el primer sprint.
 * Ejecutar pruebas de extremo a extremo automatizadas de enfoque funcional positivo para validar las HU implementadas en el primer sprint.
