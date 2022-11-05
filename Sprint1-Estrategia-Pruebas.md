@@ -14,10 +14,10 @@ Finalización:  06/11/2022
 
 |**Recurso**|**Experiencia**|**Disponibilidad**|
 | :- | :- | :- |
-|Ingeniero Tester 1|Ingeniero de desarrollo con experiencia en pruebas E2E automatizadas para aplicaciones web. | 8h |
-|Ingeniero Tester 2|Ingeniero de desarrollo con experiencia en pruebas E2E automatizadas para aplicaciones web. | 8h |
-|Ingeniero Tester 3|Ingeniero de desarrollo con experiencia en pruebas E2E automatizadas para aplicaciones web. | 8h |
-|Ingeniero Tester 4|Ingeniero de desarrollo con experiencia en pruebas E2E automatizadas para aplicaciones web. | 8h |
+|Ingeniero de Pruebas de SW|Ingeniero de desarrollo con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 8h |
+|Ingeniero de Pruebas de SW|Ingeniero de desarrollo con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 8h |
+|Ingeniero de Pruebas de SW|Ingeniero de desarrollo con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 8h |
+|Ingeniero de Pruebas de SW|Ingeniero de desarrollo con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 8h |
 
 ### Recursos Computacionales
 |**Recurso**|**Características**|**Cantidad**|
@@ -26,6 +26,9 @@ Finalización:  06/11/2022
 |Laptop Lenovo | AMD Ryzen 7 1.8GHz, 16GB RAM, 480GB SDD | 1 |
 |Laptop Lenovo | Intel(R) Core(TM) i5-10400, 32GB RAM, 500GB SDD | 1 |
 |Equipo 4 | ... | 1 |
+
+### Recursos Económicos para la contratación de servicios/personal:
+No aplica para este presupuesto.
 
 ## Herramientas
 * Espresso
