@@ -12,6 +12,9 @@ Teniendo en cuenta el atributo de calidad facilidad de modificación, apoyando l
 
 ![image](https://user-images.githubusercontent.com/98719877/200141745-a7f03a95-180e-4b71-a8eb-c9afa50ce090.png)
 
+
+# Contexto de la estrategia de pruebas
+
 ## Objetivos
 * Ejecutar pruebas de extremo a extremo manuales de enfoque funcional positivo para validar las HU implementadas en el primer sprint.
 * Ejecutar pruebas de extremo a extremo automatizadas de enfoque funcional positivo para validar las HU implementadas en el primer sprint.
