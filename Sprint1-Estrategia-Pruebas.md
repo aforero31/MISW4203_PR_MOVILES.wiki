@@ -1,11 +1,11 @@
 # Estrategia de pruebas
 
 ## Objetivos
-* Ejecutar pruebas manuales exploratorias de enfoque funcional positivo y negativo con el fin de establecer el inventario de funcionalidades de la aplicación.
-* Ejecutar pruebas de integración con API Espresso para validar las interacciones del usuario con la UI de la aplicación. 
+* Ejecutar pruebas de extremo a extremo manuales de enfoque funcional positivo para validar las HU implementadas en el primer sprint.
+* Ejecutar pruebas de extremo a extremo automatizadas de enfoque funcional positivo para validar las HU implementadas en el primer sprint.
 
-## Duración de la iteración
-Inicio:        01/11/2022
+## Duración de la iteración (Sprint1)
+Inicio:        24/10/2022
 Finalización:  06/11/2022
 
 ## Presupuesto de Pruebas
@@ -30,14 +30,11 @@ Finalización:  06/11/2022
 ### Recursos Económicos para la contratación de servicios/personal:
 No aplica para este presupuesto.
 
-## Herramientas
-* 
-
 ## TNT (Técnicas/Niveles/Tipos) de pruebas:
 
 |**Técnica**|**Nivel**|**Tipo**|**Objetivo**|
-| :- | :- | :- |
-|Pruebas exploratorias manuales | Sistema | Funcionales Positivas | 1 |
+| :- | :- | :- | :- |
+|Pruebas E2E manuales | Sistema | Funcionales Positivas | 1 |
 |Pruebas E2E automatizadas - Espresso | Sistema | Funcionales Positivas | 2 |
 
 ## Distribución de Esfuerzo
