@@ -9,4 +9,4 @@
 
 ## Diagrama de paquetes
 
-![image](https://user-images.githubusercontent.com/98719877/200141422-bee1a9ee-eafd-4a4a-ad6f-f090abb6fc8d.png)
+![image](https://user-images.githubusercontent.com/98719877/200141745-a7f03a95-180e-4b71-a8eb-c9afa50ce090.png)
