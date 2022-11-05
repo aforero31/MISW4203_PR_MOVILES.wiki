@@ -1,8 +1,7 @@
 # Aplicación bajo pruebas
 
-|**Item**|**Descripción**|
+|**Nombre**|**Vinilos Mobile **|
 | :- | :- |
-|Nombre | Vinilos Mobile |
 |Versión | 0.9.0 |
 |Descripción | Versión para dispositivos móviles de la aplicación Vinilos de la empresa The Software Design Company. Utiliza un API Rest ya implementada con las funcionalidades de la versión web de Vinilos. |
 | Funcionalidades | Durante el primer sprint de desarrollo de la aplicación se implementan las siguientes historias de usuario: Consultar catálogo de álbumes, Consultar información detallada de un album y Consultar el listado de artistas |
@@ -12,8 +11,8 @@
 * Ejecutar pruebas de extremo a extremo automatizadas de enfoque funcional positivo para validar las HU implementadas en el primer sprint.
 
 ## Duración de la iteración (Sprint1)
-Inicio:        24/10/2022
-Finalización:  06/11/2022
+* Inicio:        24/10/2022
+* Finalización:  06/11/2022
 
 ## Presupuesto de Pruebas
 
@@ -45,9 +44,11 @@ No aplica para este presupuesto.
 |Pruebas E2E automatizadas - Espresso | Sistema | Funcionales Positivas | 2 |
 
 ## Distribución de Esfuerzo
+
 Durante este primer sprint, la distribución de esfuerzo se enfoca en la ejecución de pruebas de nivel de sistema, priorizando pruebas de extremo a extremo, tanto manuales como automatizadas, directamente en los emuladores configurados en las máquinas de cada desarrollador.
 
-### Distribución de horas por persona (32 horas totales, distribuidas en 4 horas semanales durante 2 semanas):
+### Distribución de horas por persona 
+32 horas totales, distribuidas en 4 horas semanales durante 2 semanas
 
 |**Semana**|**Duración**|**Actividad**|
 | :- | :- | :- |
