@@ -2,7 +2,9 @@
 
 ## Patrón de arquitectura MVVM
 
-La aplicación se implementa bajo los lineamientos del patrón de arquitectura Model View ViewModel con el propósito de separar las responsabilidades y facilitar el mantenimiento de la misma.
+La aplicación se implementa bajo los lineamientos del patrón de arquitectura Model View ViewModel con el propósito de separar las responsabilidades y facilitar el mantenimiento de la misma. 
+
+Para este primer sprint se implementan clases fragments, viewmodels, repositories, models y métodos de adaptador de servicio para las historias de usuario: Consultar catálogo de álbumes, Consultar información detallada de un álbum y Consultar el listado de artistas
 
 ## Patrones de diseño: Repository, Service Adapter
 
