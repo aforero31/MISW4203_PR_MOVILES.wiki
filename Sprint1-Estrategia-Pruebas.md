@@ -1,7 +1,7 @@
 # Aplicación bajo pruebas
 
 |**Item**|**Descripción**|
-| :- | :- | :- |
+| :- | :- |
 |Nombre | Vinilos Mobile |
 |Versión | 0.9.0 |
 |Descripción | Versión para dispositivos móviles de la aplicación Vinilos de la empresa The Software Design Company. Utiliza un API Rest ya implementada con las funcionalidades de la versión web de Vinilos. |
@@ -50,7 +50,7 @@ Durante este primer sprint, la distribución de esfuerzo se enfoca en la ejecuci
 ### Distribución de horas por persona (32 horas totales, distribuidas en 4 horas semanales durante 2 semanas):
 
 |**Semana**|**Duración**|**Actividad**|
-| :- | :- | :- | :- |
+| :- | :- | :- |
 | 1 | 2h | Revisar codelabs/tutoriales herramienta Espresso |
 | 1 | 1h | Configurar emuladores Lollipop (API-22), Marshmallow (API-23), Nougat (API-25), Oreo (API-27), Pie (API-8) y Tiramisu (API-33) |
 | 2 | 1h | Ejecutar pruebas E2E manuales para las historias de usuario del sprint |
