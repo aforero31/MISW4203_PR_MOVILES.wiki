@@ -11,7 +11,7 @@
 ---------
 #### Sprint 1
 * [Reuniones semanales](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Reuniones-Semanales-Sprint1)
-* [Diseño Arquitectónico](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint1-Arquitectura)
+* [Diseño Arquitectónico](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Arquitectura-Sprint1)
 * [Estrategia de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Estrategia-Pruebas-Sprint1)
 * [Inventario de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Inventario-Pruebas-Sprint1)
 * [Scripts Expresso](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint1-Expresso)
@@ -20,24 +20,24 @@
 
 ---------
 #### Sprint 2
-* [Reuniones semanales](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Reuniones-Semanales)
-* [Diseño Arquitectónico](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Arquitectura)
-* [Estrategia de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Estrategia-Pruebas)
-* [Inventario de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Inventario)
-* [Scripts Expresso](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Expresso)
-* [Reporte Defectos](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Defectos)
-* [Análisis Desempeño](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Performance)
-* [Retrospectiva](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint2-Retrospectiva)
+* [Reuniones semanales](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Reuniones-Semanales-Sprint2)
+* [Diseño Arquitectónico](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Arquitectura-Sprint2)
+* [Estrategia de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Estrategia-Pruebas-Sprint2)
+* [Inventario de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Inventario-Sprint2)
+* [Scripts Expresso](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Expresso-Sprint2)
+* [Reporte Defectos](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Defectos-Sprint2)
+* [Análisis Desempeño](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Performance-Sprint2)
+* [Retrospectiva](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Retrospectiva-Sprint2)
 
 ---------
 #### Sprint 3
-* [Reuniones semanales](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Reuniones-Semanales)
-* [Diseño Arquitectónico](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Arquitectura)
-* [Estrategia de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Estrategia-Pruebas)
-* [Inventario de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Inventario)
-* [Scripts Expresso](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Expresso)
-* [Reporte Defectos](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Defectos)
-* [Análisis Desempeño](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Performance)
-* [Pruebas Reconocimiento/Exploración](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Reconocimiento)
-* [Revisión Accesibilidad](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Accesibilidad)
-* [Retrospectiva](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint3-Retrospectiva)
+* [Reuniones semanales](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Reuniones-Semanales-Sprint3)
+* [Diseño Arquitectónico](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Arquitectura-Sprint3)
+* [Estrategia de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Estrategia-Pruebas-Sprint3)
+* [Inventario de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Inventario-Sprint3)
+* [Scripts Expresso](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Expresso-Sprint3)
+* [Reporte Defectos](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Defectos-Sprint3)
+* [Análisis Desempeño](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Performance-Sprint3)
+* [Pruebas Reconocimiento/Exploración](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Reconocimiento)
+* [Revisión Accesibilidad](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Accesibilidad-Sprint3)
+* [Retrospectiva](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Retrospectiva-Sprint3)
