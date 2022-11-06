@@ -18,7 +18,12 @@
 * Cambiar el nombre que se muestra en la nav_bar por Vinilos.
 
 ### Pantallazo
-<img width="371" alt="Nexus_ppal" src="https://user-images.githubusercontent.com/98658496/200197471-9431b0d1-8b55-409b-aa3a-0ce9bd779d33.png">
+
+| Nexus 4              |  Pix 5                    |
+| :- | :- |
+|<img width="214" alt="Nexus_ppal" src="https://user-images.githubusercontent.com/98658496/200197471-9431b0d1-8b55-409b-aa3a-0ce9bd779d33.png">| |
+
+***
 
 ### Acceso a menú Usuario Visitante
 
@@ -39,7 +44,6 @@
 | Nexus 4              |  Pix 5                    |
 | :- | :- |
 |<img width="214" alt="Nexus_menu" src="https://user-images.githubusercontent.com/98658496/200198370-ab2ee52b-43b6-400d-9dda-e3e89b6f99f4.png">| |
-
 
 ***
 
