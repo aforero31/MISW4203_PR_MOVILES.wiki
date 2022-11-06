@@ -41,4 +41,26 @@
 |<img width="214" alt="Nexus_menu" src="https://user-images.githubusercontent.com/98658496/200198370-ab2ee52b-43b6-400d-9dda-e3e89b6f99f4.png">| |
 
 
+***
+
+## Listado de álbumes
+
+### Resultados
+* Al ingresar a la funcionalidad de álbumes se evidencia que se muestra el listado de registros presentados por el back.
+* La información se presenta conforme a lo estipulado: Imagen, nombre del álbum, artista.
+* Al dar clic sobre cualquier elemento de uno de los registros se evidencia que se redirige a una nueva funcionalidad.
+
+### Defectos
+* Se observa un imagen de componente de carga detrás de los registros presentados en el sistema.
+* No se evidencia la caja de texto de búsqueda conforme a lo definido en la HU.
+
+### Mejoras
+* Implementar interfaz de usuario con estilos de acuerdo a lo diseñado.
+
+### Pantallazos
+
+| Nexus 4              |  Pix 5                    |
+| :- | :- |
+|<img width="214" alt="Nexus_listsAlbum" src="https://user-images.githubusercontent.com/98658496/200198933-3369bd8d-45e6-4e07-8ed5-a0361231253c.png">| |
+
 
