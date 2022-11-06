@@ -37,10 +37,8 @@
 
 
 | Nexus 4              |  Pix 5                    |
-|:-|:-|
 |      
-<img width="314" alt="Nexus_menu" src="https://user-images.githubusercontent.com/98658496/200198370-ab2ee52b-43b6-400d-9dda-e3e89b6f99f4.png">
-               |                           |
+<img width="314" alt="Nexus_menu" src="https://user-images.githubusercontent.com/98658496/200198370-ab2ee52b-43b6-400d-9dda-e3e89b6f99f4.png">| |
 
 
 
