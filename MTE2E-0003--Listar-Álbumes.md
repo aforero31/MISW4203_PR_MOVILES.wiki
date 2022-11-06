@@ -20,9 +20,9 @@
 
 ### Pantallazo
 
-| Nexus 4              |  Pix 5                    |
+| Nexus 4              |  Pixel 5                    |
 | :- | :- |
-|<img width="214" alt="Nexus_ppal" src="https://user-images.githubusercontent.com/98658496/200197471-9431b0d1-8b55-409b-aa3a-0ce9bd779d33.png">|<img width="284" alt="Pixel_ppal" src="https://user-images.githubusercontent.com/98658496/200200328-888d61d3-1f08-445a-98ee-f0be9e9e4b79.png">
+|<img width="284" alt="Nexus_ppal" src="https://user-images.githubusercontent.com/98658496/200197471-9431b0d1-8b55-409b-aa3a-0ce9bd779d33.png">|<img width="284" alt="Pixel_ppal" src="https://user-images.githubusercontent.com/98658496/200200328-888d61d3-1f08-445a-98ee-f0be9e9e4b79.png">
 |
 
 ***
