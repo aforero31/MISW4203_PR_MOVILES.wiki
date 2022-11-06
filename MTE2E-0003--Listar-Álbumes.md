@@ -2,6 +2,7 @@
 
 ## Dispositivos: 
 * Nexus 4 API 23
+* Pixel 5 API 30
 
 ### Acceso a pantalla inicial
 
