@@ -8,12 +8,22 @@
 |Ambiente de pruebas 3| Emulador Pixel 5 API-30 / Windows 11 Home Single Language version 21H2 / Intel(R) Core(TM) i7-1165G7 2.80GHz, 16GB RAM, 480GB SDD |
 |Ambiente de pruebas 4| Emulador Pixel 3A API-33 / macOS Monterrey 12.6 / Apple M1 2,6 GHz 8-core, 8GB RAM, 480GB SSD |
 
+## Escenarios de Pruebas
+
 | ID | Fecha | Tester | Funcionalidad | Requerimiento | Tipo | Nombre Escenario | Ambiente Pruebas | Issue ID |
 | :- | :- | :- | :- | :- | :- | :- | :- | :- |
-| MT-E2E-G32-0001 | 06/11/2022 | Marlon Agón | Listar Álbumes | Funcional | Positivo | Listar álbumes | AP-1 |... |
-| MT-E2E-G32-0002 | 06/11/2022 | Cesar Solano | Listar Álbumes | Funcional | Positivo | Listar álbumes | AP-2 |... |
-| MT-E2E-G32-0003 | 06/11/2022 | Lucia Forero | Listar Álbumes | Funcional | Positivo | Listar álbumes | AP-3 |... |
-| MT-E2E-G32-0004 | 06/11/2022 | Anderson Castiblanco | Listar Álbumes | Funcional | Positivo | Listar álbumes | AP-4 |... |
+| MTE2E-0001 | 06/11/2022 | Marlon Agón | Listar Álbumes | Funcional | Positivo | Listar álbumes | AP-1 |... |
+| MTE2E-0002 | 06/11/2022 | Cesar Solano | Listar Álbumes | Funcional | Positivo | Listar álbumes | AP-2 |... |
+| MTE2E-0003 | 06/11/2022 | Lucia Forero | Listar Álbumes | Funcional | Positivo | Listar álbumes | AP-3 |... |
+| MTE2E-0004 | 06/11/2022 | Anderson Castiblanco | Listar Álbumes | Funcional | Positivo | Listar álbumes | AP-4 |... |
+| MTE2E-0005 | 06/11/2022 | Marlon Agón | Detallar Álbum | Funcional | Positivo | Detallar álbum | AP-1 |... |
+| MTE2E-0006 | 06/11/2022 | Cesar Solano | Detallar Álbum | Funcional | Positivo | Detallar álbum | AP-2 |... |
+| MTE2E-0007 | 06/11/2022 | Lucia Forero | Detallar Álbum | Funcional | Positivo | Detallar álbum | AP-3 |... |
+| MTE2E-0008 | 06/11/2022 | Anderson Castiblanco | Detallar Álbum | Funcional | Positivo | Detallar álbum | AP-4 |... |
+| MTE2E-0009 | 06/11/2022 | Marlon Agón | Listar Artistas | Funcional | Positivo | Listar artistas | AP-1 |... |
+| MTE2E-0010 | 06/11/2022 | Cesar Solano | Listar Artistas | Funcional | Positivo | Listar artistas | AP-2 |... |
+| MTE2E-0011 | 06/11/2022 | Lucia Forero | Listar Artistas | Funcional | Positivo | Listar artistas | AP-3 |... |
+| MTE2E-0012 | 06/11/2022 | Anderson Castiblanco | Listar Artistas | Funcional | Positivo | Listar artistas | AP-4 |... |
 
 
 
