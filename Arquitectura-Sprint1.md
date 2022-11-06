@@ -14,7 +14,8 @@ Para este primer sprint se implementan clases fragments, viewmodels, repositorie
 
 ## Diagrama de clases
 
-...
+![Diagrama de clases](https://user-images.githubusercontent.com/99229818/200200630-0070cae0-6c00-4c3b-9b90-85e9a0431826.png)
+
 
 ## Diagrama de paquetes
 
