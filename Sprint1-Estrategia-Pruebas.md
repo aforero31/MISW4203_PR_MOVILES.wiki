@@ -40,7 +40,7 @@ Teniendo en cuenta el atributo de calidad facilidad de modificación, apoyando l
 |Laptop Lenovo | AMD Ryzen 7 1.8GHz, 16GB RAM, 480GB SDD | 1 |
 |Laptop Lenovo | Intel(R) Core(TM) i5-10400, 32GB RAM, 500GB SDD | 1 |
 |Laptop Lenovo | 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz, 16GB RAM, 480GB SDD | 1 |
-|MacBook Pro | Procesador 2,6 GHz 6-core Intel Core i7, Memoria 16GB, 500GB SSD | 1 |
+|MacBook Pro | Procesador 2,6 GHz 8-core Apple M1, 8GB RAM, 480GB SSD | 1 |
 
 ### Recursos Económicos para la contratación de servicios/personal:
 No aplica para este presupuesto.
