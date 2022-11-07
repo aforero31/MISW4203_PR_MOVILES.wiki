@@ -22,7 +22,8 @@ Pantallazo
 
 | Pixel C API 25              |  Pixel 6 Pro API 32                    |
 | :- | :- |
-|<img width="367" alt="PixelC_DetailAlbum" src="https://user-images.githubusercontent.com/98658496/200218829-a6134b10-9047-4d19-a20d-b2cdd6f341de.png">|<img width="270" alt="Pixel6_ListArtistas" src="https://user-images.githubusercontent.com/98658496/200218913-07bd779a-1242-4018-9cad-93cf0d2d154a.png">|
+|<img width="367" alt="PixelC_DetailAlbum" src="https://user-images.githubusercontent.com/98658496/200218829-a6134b10-9047-4d19-a20d-b2cdd6f341de.png">|<img width="269" alt="Pixel6_listAlbum" src="https://user-images.githubusercontent.com/98658496/200219093-e25e4f42-9a24-42dc-9406-ec0e3908691f.png">
+|
 
 
 
