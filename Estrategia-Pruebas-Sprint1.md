@@ -2,7 +2,7 @@
 
 |Nombre|Vinilos Mobile|
 | :- | :- |
-|Versión | 1.0.0-sprint1 |
+|Versión | 1.0.0 |
 |Descripción | Versión para dispositivos móviles de la aplicación Vinilos de la empresa The Software Design Company. Utiliza un API Rest ya implementada con las funcionalidades de la versión web de Vinilos. |
 | Funcionalidades | Durante el primer sprint de desarrollo de la aplicación se implementan las siguientes historias de usuario: Consultar catálogo de álbumes, Consultar información detallada de un album y Consultar el listado de artistas |
 
