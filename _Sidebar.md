@@ -14,9 +14,9 @@
 * [Diseño Arquitectónico](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Arquitectura-Sprint1)
 * [Estrategia de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Estrategia-Pruebas-Sprint1)
 * [Inventario de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Inventario-Pruebas-Sprint1)
-* [Scripts Expresso](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint1-Expresso)
-* [Reporte Defectos](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint1-Defectos)
-* [Retrospectiva](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Sprint1-Retrospectiva)
+* [Scripts Expresso](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Scripts-Espresso-Sprint1)
+* [Reporte Defectos](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Defectos-Sprint1)
+* [Retrospectiva](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Retrospectiva-Sprint)
 
 ---------
 #### Sprint 2
