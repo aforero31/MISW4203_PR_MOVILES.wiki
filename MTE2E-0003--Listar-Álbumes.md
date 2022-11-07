@@ -16,14 +16,12 @@
 
 ### Mejoras
 * Implementar interfaz de usuario con estilos de acuerdo a lo diseñado.
-* Cambiar el nombre que se muestra en la nav_bar por Vinilos.
 
 ### Pantallazo
 
 | Nexus 4              |  Pixel 5                    |
 | :- | :- |
-|<img width="314" alt="Nexus_ppal" src="https://user-images.githubusercontent.com/98658496/200197471-9431b0d1-8b55-409b-aa3a-0ce9bd779d33.png">|<img width="284" alt="Pixel_ppal" src="https://user-images.githubusercontent.com/98658496/200200328-888d61d3-1f08-445a-98ee-f0be9e9e4b79.png">
-|
+|<img width="297" alt="Nexus_ppal" src="https://user-images.githubusercontent.com/98658496/200203162-28c7e972-c8b5-4989-8a6a-2adc821d7c64.png">|<img width="295" alt="Pixel_ppal" src="https://user-images.githubusercontent.com/98658496/200203185-dce5e9a4-68b6-452c-bc1a-996d93cca6db.png">|
 
 ***
 
@@ -35,7 +33,7 @@
 * Se evidencia una nav_bar y un objeto para devolverse a la ventana anterior.
 
 ### Defectos
-* Cambiar el titulo que se presenta en el menu de Usuario Menu por Vinilos o modificar moockup
+N/A
 
 ### Mejoras
 * Implementar interfaz de usuario con estilos de acuerdo a lo diseñado.
@@ -45,8 +43,7 @@
 
 | Nexus 4              |  Pixel 5                    |
 | :- | :- |
-|<img width="314" alt="Nexus_menu" src="https://user-images.githubusercontent.com/98658496/200198370-ab2ee52b-43b6-400d-9dda-e3e89b6f99f4.png">|<img width="280" alt="Pixel_menu" src="https://user-images.githubusercontent.com/98658496/200200574-86c44fe0-161f-44d7-bc32-1f0f94abaf76.png">
-|
+|<img width="302" alt="Nexus_menu" src="https://user-images.githubusercontent.com/98658496/200203219-25639e36-9922-49da-8217-047164272c6d.png">|<img width="286" alt="Pixel_menu" src="https://user-images.githubusercontent.com/98658496/200203237-c6aabea9-969b-4663-bafd-6b1e1c9ccf55.png">|
 
 ***
 
@@ -68,6 +65,8 @@
 
 | Nexus 4              |  Pixel 5                    |
 | :- | :- |
-|<img width="314" alt="Nexus_listsAlbum" src="https://user-images.githubusercontent.com/98658496/200198933-3369bd8d-45e6-4e07-8ed5-a0361231253c.png">|<img width="284" alt="Pixel_ListAlbum" src="https://user-images.githubusercontent.com/98658496/200200585-091afa77-7fc2-4eb2-8136-1ce9af87ea95.png">|
+|<img width="295" alt="Nexus_ListArtist" src="https://user-images.githubusercontent.com/98658496/200203274-c49da9f2-496c-4e31-9afa-19613b896d48.png">|<img width="278" alt="Pixel_ListArtist" src="https://user-images.githubusercontent.com/98658496/200203306-a0befdeb-65e7-4fa9-a056-3f4e58abe1c6.png">|
+
+
 
 
