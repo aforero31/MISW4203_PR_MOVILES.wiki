@@ -5,10 +5,10 @@
 | [MTE2E-0003](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0003--Listar-%C3%81lbumes) | 06/11/2022 | E2E manuales | Funcional Positiva | Listar álbumes 
 | [MT2E2-0007](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0007---Detallar-%C3%81lbum) | 06/11/2022 | E2E manuales | Funcional Positiva | Detallar álbum | 
 | [MT2E2-0011](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0011---Listar-Artistas) | 06/11/2022 | E2E manuales | Funcional Positiva | Listar Artista | 
-| ATE2E-0001 | 06/11/2022 | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes | 
-| ATE2E-0002 | 06/11/2022 | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes |
-| ATE2E-0003 | 06/11/2022 | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes |
-| ATE2E-0004 | 06/11/2022 | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes | 
+| [ATE2E-0001](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/ATE2E-0001) | 06/11/2022 | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes | 
+| [ATE2E-0002](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/ATE2E-0002) | 06/11/2022 | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes |
+| [ATE2E-0003](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/ATE2E-0003) | 06/11/2022 | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes |
+| [ATE2E-0004](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/ATE2E-0004) | 06/11/2022 | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes | 
 | ATE2E-0005 | 06/11/2022 | E2E automatizadas Espresso | Funcional Positiva | Detallar álbum | 
 | ATE2E-0006 | 06/11/2022 | E2E automatizadas Espresso | Funcional Positiva | Detallar álbum | 
 | ATE2E-0007 | 06/11/2022 | E2E automatizadas Espresso | Funcional Positiva| Detallar álbum | 
