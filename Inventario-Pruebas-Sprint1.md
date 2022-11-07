@@ -12,10 +12,10 @@
 
 | ID | Fecha | Tester | Funcionalidad | Técnica| Tipo | Nombre Escenario | Ambiente Pruebas | 
 | :- | :- | :- | :- | :- | :- | :- | :- | 
-| MTE2E-0001 | 06/11/2022 | Marlon Agón | Listar Álbumes | E2E manuales | Funcional Positiva | Listar álbumes | AP-1 |
+| [MT2E2-0001](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0001---Listar-%C3%81lbumes) | 06/11/2022 | Marlon Agón | Listar Álbumes | E2E manuales | Funcional Positiva | Listar álbumes | AP-1 |
 | [MT2E2-0002](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0002---Listar-%C3%81lbumes) | 06/11/2022 | Cesar Solano | Listar Álbumes | E2E manuales | Funcional Positiva | Listar álbumes | AP-2 |
 | [MTE2E-0003](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0003--Listar-%C3%81lbumes) | 06/11/2022 | Lucia Forero | Listar Álbumes | E2E manuales | Funcional Positiva | Listar álbumes | AP-3 |
-| MTE2E-0004 | 06/11/2022 | Anderson Castiblanco | Listar Álbumes | E2E manuales | Funcional Positiva | Listar álbumes | AP-4 |
+| [MT2E2-0004](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0004---Listar-%C3%81lbumes) | 06/11/2022 | Anderson Castiblanco | Listar Álbumes | E2E manuales | Funcional Positiva | Listar álbumes | AP-4 |
 | MTE2E-0005 | 06/11/2022 | Marlon Agón | Detallar Álbum | E2E manuales | Funcional Positiva | Detallar álbum | AP-1 |
 | [MT2E2-0006](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0006---Detallar-%C3%81lbum) | 06/11/2022 | Cesar Solano | Detallar Álbum | E2E manuales | Funcional Positiva | Detallar álbum | AP-2 |
 | [MT2E2-0007](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0007---Detallar-%C3%81lbum) | 06/11/2022 | Lucia Forero | Detallar Álbum | E2E manuales | Funcional Positiva| Detallar álbum | AP-3 |
