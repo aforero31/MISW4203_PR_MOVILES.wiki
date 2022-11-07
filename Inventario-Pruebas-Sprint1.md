@@ -21,7 +21,7 @@
 | [MT2E2-0007](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0007---Detallar-%C3%81lbum) | 06/11/2022 | Lucia Forero | Detallar Álbum | E2E manuales | Funcional Positiva| Detallar álbum | AP-3 |
 | MTE2E-0008 | 06/11/2022 | Anderson Castiblanco | Detallar Álbum | E2E manuales | Funcional Positiva| Detallar álbum | AP-4 |
 | MTE2E-0009 | 06/11/2022 | Marlon Agón | Listar Artistas | E2E manuales | Funcional Positiva| Listar artistas | AP-1 |
-| MTE2E-0010 | 06/11/2022 | Cesar Solano | Listar Artistas | E2E manuales | Funcional Positiva| Listar artistas | AP-2 |
+| [MT2E2-0010](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0010---Listar-Artistas) | 06/11/2022 | Cesar Solano | Listar Artistas | E2E manuales | Funcional Positiva| Listar artistas | AP-2 |
 | [MT2E2-0011](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0011---Listar-Artistas) | 06/11/2022 | Lucia Forero | Listar Artistas | E2E manuales | Funcional Positiva| Listar artistas | AP-3 |
 | MTE2E-0012 | 06/11/2022 | Anderson Castiblanco | Listar Artistas | E2E manuales | Funcional Positiva| Listar artistas | AP-4 |
 | [ATE2E-0001](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/ATE2E-0001)  | 06/11/2022 | Marlon Agón | Listar Álbumes | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes | AP-1 |
