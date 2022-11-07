@@ -10,32 +10,32 @@
 
 ## Escenarios de Pruebas
 
-| ID | Fecha | Tester | Funcionalidad | Técnica| Tipo | Nombre Escenario | Ambiente Pruebas | Issue ID |
-| :- | :- | :- | :- | :- | :- | :- | :- | :- |
-| MTE2E-0001 | 06/11/2022 | Marlon Agón | Listar Álbumes | E2E manuales | Funcional Positiva | Listar álbumes | AP-1 |... |
-| MTE2E-0002 | 06/11/2022 | Cesar Solano | Listar Álbumes | E2E manuales | Funcional Positiva | Listar álbumes | AP-2 |... |
-| [MTE2E-0003](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0003--Listar-%C3%81lbumes) | 06/11/2022 | Lucia Forero | Listar Álbumes | E2E manuales | Funcional Positiva | Listar álbumes | AP-3 |... |
-| MTE2E-0004 | 06/11/2022 | Anderson Castiblanco | Listar Álbumes | E2E manuales | Funcional Positiva | Listar álbumes | AP-4 |... |
-| MTE2E-0005 | 06/11/2022 | Marlon Agón | Detallar Álbum | E2E manuales | Funcional Positiva | Detallar álbum | AP-1 |... |
-| MTE2E-0006 | 06/11/2022 | Cesar Solano | Detallar Álbum | E2E manuales | Funcional Positiva | Detallar álbum | AP-2 |... |
-| [MT2E2-0007](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0007---Detallar-%C3%81lbum) | 06/11/2022 | Lucia Forero | Detallar Álbum | E2E manuales | Funcional Positiva| Detallar álbum | AP-3 |... |
-| MTE2E-0008 | 06/11/2022 | Anderson Castiblanco | Detallar Álbum | E2E manuales | Funcional Positiva| Detallar álbum | AP-4 |... |
-| MTE2E-0009 | 06/11/2022 | Marlon Agón | Listar Artistas | E2E manuales | Funcional Positiva| Listar artistas | AP-1 |... |
-| MTE2E-0010 | 06/11/2022 | Cesar Solano | Listar Artistas | E2E manuales | Funcional Positiva| Listar artistas | AP-2 |... |
-| MTE2E-0011 | 06/11/2022 | Lucia Forero | Listar Artistas | E2E manuales | Funcional Positiva| Listar artistas | AP-3 |... |
-| MTE2E-0012 | 06/11/2022 | Anderson Castiblanco | Listar Artistas | E2E manuales | Funcional Positiva| Listar artistas | AP-4 |... |
-| ATE2E-0001 | 06/11/2022 | Marlon Agón | Listar Álbumes | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes | AP-1 |... |
-| ATE2E-0002 | 06/11/2022 | Cesar Solano | Listar Álbumes | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes | AP-2 |... |
-| ATE2E-0003 | 06/11/2022 | Lucia Forero | Listar Álbumes | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes | AP-3 |... |
-| ATE2E-0004 | 06/11/2022 | Anderson Castiblanco | Listar Álbumes | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes | AP-4 |... |
-| ATE2E-0005 | 06/11/2022 | Marlon Agón | Detallar Álbum | E2E automatizadas Espresso | Funcional Positiva | Detallar álbum | AP-1 |... |
-| ATE2E-0006 | 06/11/2022 | Cesar Solano | Detallar Álbum | E2E automatizadas Espresso | Funcional Positiva | Detallar álbum | AP-2 |... |
-| ATE2E-0007 | 06/11/2022 | Lucia Forero | Detallar Álbum | E2E automatizadas Espresso | Funcional Positiva| Detallar álbum | AP-3 |... |
-| ATE2E-0008 | 06/11/2022 | Anderson Castiblanco | Detallar Álbum | E2E automatizadas Espresso | Funcional Positiva| Detallar álbum | AP-4 |... |
-| ATE2E-0009 | 06/11/2022 | Marlon Agón | Listar Artistas | E2E automatizadas Espresso | Funcional Positiva| Listar artistas | AP-1 |... |
-| ATE2E-0010 | 06/11/2022 | Cesar Solano | Listar Artistas | E2E automatizadas Espresso | Funcional Positiva| Listar artistas | AP-2 |... |
-| ATE2E-0011 | 06/11/2022 | Lucia Forero | Listar Artistas | E2E automatizadas Espresso | Funcional Positiva| Listar artistas | AP-3 |... |
-| ATE2E-0012 | 06/11/2022 | Anderson Castiblanco | Listar Artistas | E2E automatizadas Espresso | Funcional Positiva| Listar artistas | AP-4 |... |
+| ID | Fecha | Tester | Funcionalidad | Técnica| Tipo | Nombre Escenario | Ambiente Pruebas | 
+| :- | :- | :- | :- | :- | :- | :- | :- | 
+| MTE2E-0001 | 06/11/2022 | Marlon Agón | Listar Álbumes | E2E manuales | Funcional Positiva | Listar álbumes | AP-1 |
+| MTE2E-0002 | 06/11/2022 | Cesar Solano | Listar Álbumes | E2E manuales | Funcional Positiva | Listar álbumes | AP-2 |
+| [MTE2E-0003](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0003--Listar-%C3%81lbumes) | 06/11/2022 | Lucia Forero | Listar Álbumes | E2E manuales | Funcional Positiva | Listar álbumes | AP-3 |
+| MTE2E-0004 | 06/11/2022 | Anderson Castiblanco | Listar Álbumes | E2E manuales | Funcional Positiva | Listar álbumes | AP-4 |
+| MTE2E-0005 | 06/11/2022 | Marlon Agón | Detallar Álbum | E2E manuales | Funcional Positiva | Detallar álbum | AP-1 |
+| MTE2E-0006 | 06/11/2022 | Cesar Solano | Detallar Álbum | E2E manuales | Funcional Positiva | Detallar álbum | AP-2 |
+| [MT2E2-0007](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MTE2E-0007---Detallar-%C3%81lbum) | 06/11/2022 | Lucia Forero | Detallar Álbum | E2E manuales | Funcional Positiva| Detallar álbum | AP-3 |
+| MTE2E-0008 | 06/11/2022 | Anderson Castiblanco | Detallar Álbum | E2E manuales | Funcional Positiva| Detallar álbum | AP-4 |
+| MTE2E-0009 | 06/11/2022 | Marlon Agón | Listar Artistas | E2E manuales | Funcional Positiva| Listar artistas | AP-1 |
+| MTE2E-0010 | 06/11/2022 | Cesar Solano | Listar Artistas | E2E manuales | Funcional Positiva| Listar artistas | AP-2 |
+| MTE2E-0011 | 06/11/2022 | Lucia Forero | Listar Artistas | E2E manuales | Funcional Positiva| Listar artistas | AP-3 |
+| MTE2E-0012 | 06/11/2022 | Anderson Castiblanco | Listar Artistas | E2E manuales | Funcional Positiva| Listar artistas | AP-4 |
+| ATE2E-0001 | 06/11/2022 | Marlon Agón | Listar Álbumes | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes | AP-1 |
+| ATE2E-0002 | 06/11/2022 | Cesar Solano | Listar Álbumes | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes | AP-2 |
+| ATE2E-0003 | 06/11/2022 | Lucia Forero | Listar Álbumes | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes | AP-3 |
+| ATE2E-0004 | 06/11/2022 | Anderson Castiblanco | Listar Álbumes | E2E automatizadas Espresso | Funcional Positiva | Listar álbumes | AP-4 |
+| ATE2E-0005 | 06/11/2022 | Marlon Agón | Detallar Álbum | E2E automatizadas Espresso | Funcional Positiva | Detallar álbum | AP-1 |
+| ATE2E-0006 | 06/11/2022 | Cesar Solano | Detallar Álbum | E2E automatizadas Espresso | Funcional Positiva | Detallar álbum | AP-2 |
+| ATE2E-0007 | 06/11/2022 | Lucia Forero | Detallar Álbum | E2E automatizadas Espresso | Funcional Positiva| Detallar álbum | AP-3 |
+| ATE2E-0008 | 06/11/2022 | Anderson Castiblanco | Detallar Álbum | E2E automatizadas Espresso | Funcional Positiva| Detallar álbum | AP-4 |
+| ATE2E-0009 | 06/11/2022 | Marlon Agón | Listar Artistas | E2E automatizadas Espresso | Funcional Positiva| Listar artistas | AP-1 |
+| ATE2E-0010 | 06/11/2022 | Cesar Solano | Listar Artistas | E2E automatizadas Espresso | Funcional Positiva| Listar artistas | AP-2 |
+| ATE2E-0011 | 06/11/2022 | Lucia Forero | Listar Artistas | E2E automatizadas Espresso | Funcional Positiva| Listar artistas | AP-3 |
+| ATE2E-0012 | 06/11/2022 | Anderson Castiblanco | Listar Artistas | E2E automatizadas Espresso | Funcional Positiva| Listar artistas | AP-4 |
 
 
 
