@@ -57,7 +57,7 @@ No aplica para este presupuesto.
 Durante el segundo sprint, la distribución de esfuerzo se enfoca en la ejecución de pruebas de nivel de sistema, priorizando pruebas de extremo a extremo, tanto manuales como automatizadas, directamente en los emuladores configurados en las máquinas de cada desarrollador.
 
 ### Distribución de horas por ingeniero
-32 horas totales, distribuidas en 4 horas semanales durante 2 semanas
+36 horas totales, distribuidas en 3 horas la primera semana y 6 horas la segunda semana
 
 |**Semana**|**Duración**|**Actividad**|
 | :- | :- | :- |
