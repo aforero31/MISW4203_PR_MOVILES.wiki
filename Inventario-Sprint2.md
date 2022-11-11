@@ -35,7 +35,7 @@
 | MTE2E-0021 | 20/11/2022 | Marlon Agón | Detallar Coleccionista | E2E manuales | Funcional Positiva | Detallar coleccionista | AP-1 |
 | MT2E2-0022 | 20/11/2022 | Cesar Solano | Detallar Coleccionista | E2E manuales | Funcional Positiva | Detallar coleccionista | AP-2 |
 | MT2E2-0023 | 20/11/2022 | Lucia Forero | Detallar Coleccionista | E2E manuales | Funcional Positiva| Detallar coleccionista | AP-3 |
-| MTE2E-0023 | 20/11/2022 | Anderson Castiblanco | Detallar Coleccionista | E2E manuales | Funcional Positiva| Detallar coleccionista | AP-4 |
+| MTE2E-0024 | 20/11/2022 | Anderson Castiblanco | Detallar Coleccionista | E2E manuales | Funcional Positiva| Detallar coleccionista | AP-4 |
 
 ## Escenarios de Pruebas Automatizadas
 
@@ -64,4 +64,4 @@
 | ATE2E-0021 | 20/11/2022 | Marlon Agón | Detallar Coleccionista | E2E automatizadas Espresso | Funcional Positiva | Detallar coleccionista | AP-1 |
 | AT2E2-0022 | 20/11/2022 | Cesar Solano | Detallar Coleccionista | E2E automatizadas Espresso | Funcional Positiva | Detallar coleccionista | AP-2 |
 | AT2E2-0023 | 20/11/2022 | Lucia Forero | Detallar Coleccionista | E2E automatizadas Espresso | Funcional Positiva| Detallar coleccionista | AP-3 |
-| ATE2E-0023 | 20/11/2022 | Anderson Castiblanco | Detallar Coleccionista | E2E automatizadas Espresso | Funcional Positiva| Detallar coleccionista | AP-4 |
+| ATE2E-0024 | 20/11/2022 | Anderson Castiblanco | Detallar Coleccionista | E2E automatizadas Espresso | Funcional Positiva| Detallar coleccionista | AP-4 |
