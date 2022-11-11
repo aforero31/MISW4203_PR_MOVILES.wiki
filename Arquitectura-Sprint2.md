@@ -19,7 +19,8 @@ Para el segundo sprint se implementan clases fragments, viewmodels, repositories
 
 ## Diagrama de paquetes
 
-![image](https://user-images.githubusercontent.com/98719877/200141745-a7f03a95-180e-4b71-a8eb-c9afa50ce090.png)
+![image](https://user-images.githubusercontent.com/98719877/201433220-9c6ca6e2-363d-4c2f-8b28-4742be8c42e2.png)
+
 
 ## Diagrama de componentes
 
