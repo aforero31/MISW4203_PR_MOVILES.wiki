@@ -10,7 +10,16 @@ Para el acceso al API Rest y toda la lógica relacionada, se implementa el patr�
 
 ![Moviles drawio (1)](https://user-images.githubusercontent.com/98658496/200205584-a181e9cc-3aee-4ff7-8e5c-17e896200001.png)
 
-Para el segundo sprint se implementan clases fragments, viewmodels, repositories, models y métodos de adaptador de servicio para las historias de usuario: Consultar catálogo de coleccionistas, Consultar información detallada de un artista y Consultar información detallada de un coleccionista.
+Para los dos primeros sprints se implementan clases fragments, viewmodels, repositories, models y métodos de adaptador de servicio para las siguientes historias de usuario: 
+
+|**Sprint**|**Historia de Usuario**|
+| :- | :- |
+| Sprint-1 | Consultar catálogo de álbumes |
+| Sprint-1 | Consultar información detallada de un álbum |
+| Sprint-1 | Consultar el listado de artistas |
+| Sprint-2 | Consultar catálogo de coleccionistas |
+| Sprint-2 | Consultar información detallada de un artista |
+| Sprint-2 | Consultar información detallada de un coleccionista |
 
 ## Diagrama de clases
 
