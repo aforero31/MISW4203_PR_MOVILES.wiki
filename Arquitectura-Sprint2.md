@@ -1,0 +1,26 @@
+# Diseño Arquitectónico
+
+## Patrón de arquitectura MVVM
+
+La aplicación se implementa bajo los lineamientos del patrón de arquitectura Model-View-ViewModel con el propósito de separar las responsabilidades y facilitar el mantenimiento de la misma. 
+
+## Patrones de diseño: Repository, Service Adapter
+
+Para el acceso al API Rest y toda la lógica relacionada, se implementa el patrón de diseño Service Adapter y para el acceso a la capa Model y la lógica de negocio, además del manejo de los escenarios online/offline, se implementa el patrón de diseño Repository.
+
+![Moviles drawio (1)](https://user-images.githubusercontent.com/98658496/200205584-a181e9cc-3aee-4ff7-8e5c-17e896200001.png)
+
+Para el segundo sprint se implementan clases fragments, viewmodels, repositories, models y métodos de adaptador de servicio para las historias de usuario: Consultar catálogo de coleccionistas, Consultar información detallada de un artista y Consultar información detallada de un coleccionista.
+
+## Diagrama de clases
+
+![Diagrama de clases](https://user-images.githubusercontent.com/99229818/200200630-0070cae0-6c00-4c3b-9b90-85e9a0431826.png)
+
+
+## Diagrama de paquetes
+
+![image](https://user-images.githubusercontent.com/98719877/200141745-a7f03a95-180e-4b71-a8eb-c9afa50ce090.png)
+
+## Diagrama de componentes
+
+![image](https://user-images.githubusercontent.com/98719877/200143854-9692a284-1a71-4f3a-b209-a32b687a82ce.png)
