@@ -53,3 +53,15 @@
 | [ATE2E-0010](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/ATE2E-0010)  | 06/11/2022 | Cesar Solano | Listar Artistas | E2E automatizadas Espresso | Funcional Positiva| Listar artistas | AP-2 |
 | [ATE2E-0011](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/ATE2E-0011)  | 06/11/2022 | Lucia Forero | Listar Artistas | E2E automatizadas Espresso | Funcional Positiva| Listar artistas | AP-3 |
 | [ATE2E-0012](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/ATE2E-0012) | 06/11/2022 | Anderson Castiblanco | Listar Artistas | E2E automatizadas Espresso | Funcional Positiva| Listar artistas | AP-4 |
+| ATE2E-0013 | 20/11/2022 | Marlon Agón | Detallar Artista| E2E automatizadas Espresso | Funcional Positiva | Detallar artista | AP-1 |
+| AT2E2-0014 | 20/11/2022 | Cesar Solano | Detallar Artista | E2E automatizadas Espresso | Funcional Positiva | Detallar artista | AP-2 |
+| AT2E2-0015 | 20/11/2022 | Lucia Forero | Detallar Artista | E2E automatizadas Espresso | Funcional Positiva| Detallar artista | AP-3 |
+| ATE2E-0016 | 20/11/2022 | Anderson Castiblanco | Detallar Artista| E2E automatizadas Espresso | Funcional Positiva| Detallar artista | AP-4 |
+| ATE2E-0017 | 20/11/2022 | Marlon Agón | Listar Coleccionistas | E2E automatizadas Espresso | Funcional Positiva| Listar coleccionistas | AP-1 |
+| AT2E2-0018 | 20/11/2022 | Cesar Solano | Listar Coleccionistas | E2E automatizadas Espresso | Funcional Positiva| Listar coleccionistas | AP-2 |
+| AT2E2-0019 | 20/11/2022 | Lucia Forero | Listar Coleccionistas | E2E automatizadas Espresso | Funcional Positiva| Listar coleccionistas| AP-3 |
+| ATE2E-0020 | 20/11/2022 | Anderson Castiblanco | Listar Coleccionistas | E2E automatizadas Espresso | Funcional Positiva| Listar coleccionistas| AP-4 |
+| ATE2E-0021 | 20/11/2022 | Marlon Agón | Detallar Coleccionista | E2E automatizadas Espresso | Funcional Positiva | Detallar coleccionista | AP-1 |
+| AT2E2-0022 | 20/11/2022 | Cesar Solano | Detallar Coleccionista | E2E automatizadas Espresso | Funcional Positiva | Detallar coleccionista | AP-2 |
+| AT2E2-0023 | 20/11/2022 | Lucia Forero | Detallar Coleccionista | E2E automatizadas Espresso | Funcional Positiva| Detallar coleccionista | AP-3 |
+| ATE2E-0023 | 20/11/2022 | Anderson Castiblanco | Detallar Coleccionista | E2E automatizadas Espresso | Funcional Positiva| Detallar coleccionista | AP-4 |
