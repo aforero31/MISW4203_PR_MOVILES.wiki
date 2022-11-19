@@ -21,3 +21,26 @@ Reunión a través de meet
 
 ### Próxima reunión
 Lunes 13/11/2022
+
+## Acta reunión - 18/11/2022
+Reunión a través de meet
+
+### Asistentes
+* Ana Lucia Forero Neme 
+* Cesar Alfonso Solano Ruíz 
+* Marlon Mauricio Agón Flórez
+* Anderson Castiblanco Prieto 
+
+### Objetivos
+* Revisar avance de la entrega, tareas pendientes y bloqueantes.
+* De ser necesario, re-asignar y re-distribuir el trabajo.
+
+### Actividades realizadas
+* Se revisan los puntos adicionales de esta entrega respecto a la anterior: 
+** Incluir micro-optimizaciones
+** Implementación hilos/corutinas
+** Reducción del consumo de memoria
+* Se revisan los pendiente y comentarios recibidos en la entrega anterior
+** Revisión de algunos errores en pruebas E2E
+* Se definen los compromisos y acciones de mejora como resultado de la retrospectiva y el avance de la primera semana del sprint.
+* Se revisa y decide que si vamos a implementar las 3 HUs planeadas en este sprint.
