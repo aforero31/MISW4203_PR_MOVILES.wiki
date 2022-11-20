@@ -3,8 +3,13 @@
 ## Micro-optimización: Overdraw
 Poner valores de _null_ para el _background_ de los _layout_ con el fin de no pintar de nuevo el mismo fondo blanco en varios layouts.
 
-Se observa el siguiente comportamiento en la forma en la que se "pinta" la UI:
+Se observa el siguiente comportamiento en la forma en la que se "pinta" la UI, mostrando algunas áreas rojas:
 
+
+![overdraw 1 initial](https://user-images.githubusercontent.com/98893623/202930279-3805abbf-27b9-4ff5-af73-e833a87057e3.jpeg)
+![overdraw 2 initial](https://user-images.githubusercontent.com/98893623/202930280-7a3e2e73-03b2-4866-af01-3b3ec554fdca.jpeg)
+![overdraw 3 initial](https://user-images.githubusercontent.com/98893623/202930281-c9f745e0-cc4d-4a30-b193-38d58fa096de.jpeg)
+![overdraw 4 initial](https://user-images.githubusercontent.com/98893623/202930282-cf54e85f-5c32-4476-9a75-eb1ea93947bb.jpeg)
 
 ...
 
