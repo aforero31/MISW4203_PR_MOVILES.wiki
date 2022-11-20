@@ -16,8 +16,8 @@ Teniendo en cuenta el atributo de calidad facilidad de modificación, apoyando l
 # Contexto de la estrategia de pruebas
 
 ## Objetivos
-* Ejecutar pruebas de extremo a extremo manuales de enfoque funcional positivo para validar las HU implementadas en el primer y segundo sprint.
-* Ejecutar pruebas de extremo a extremo automatizadas de enfoque funcional positivo para validar las HU implementadas en el primer y segundo sprint.
+* Ejecutar pruebas de extremo a extremo manuales de enfoque funcional positivo para validar y perfilar las HU implementadas en los sprints 1 y 2.
+* Ejecutar pruebas de extremo a extremo automatizadas de enfoque funcional positivo para validar las HU implementadas en los sprints 1 y 2.
 
 ## Duración de la iteración (Sprint1)
 * Inicio:        07/11/2022
@@ -29,10 +29,10 @@ Teniendo en cuenta el atributo de calidad facilidad de modificación, apoyando l
 
 |**Recurso**|**Experiencia**|**Disponibilidad**|
 | :- | :- | :- |
-|Ingeniero de Pruebas de SW - Marlon Agón | Ingeniero desarrollo backend con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 9h |
-|Ingeniero de Pruebas de SW - Cesar Solano | Ingeniero desarrollo backend con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 9h |
-|Ingeniero de Pruebas de SW - Ana Lucia Forero | Ingeniero desarrollo backend con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 9h |
-|Ingeniero de Pruebas de SW - Anderson Castiblanco | Ingeniero desarrollo full stack con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 9h |
+|Ingeniero de Pruebas de SW - Marlon Agón | Ingeniero desarrollo backend con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 12h |
+|Ingeniero de Pruebas de SW - Cesar Solano | Ingeniero desarrollo backend con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 12h |
+|Ingeniero de Pruebas de SW - Ana Lucia Forero | Ingeniero desarrollo backend con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 12h |
+|Ingeniero de Pruebas de SW - Anderson Castiblanco | Ingeniero desarrollo full stack con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 12h |
 
 ### Recursos Computacionales
 |**Recurso**|**Características**|**Cantidad**|
@@ -57,13 +57,14 @@ No aplica para este presupuesto.
 Durante el segundo sprint, la distribución de esfuerzo se enfoca en la ejecución de pruebas de nivel de sistema, priorizando pruebas de extremo a extremo, tanto manuales como automatizadas, directamente en los emuladores configurados en las máquinas de cada desarrollador.
 
 ### Distribución de horas por ingeniero
-36 horas totales, distribuidas en 3 horas la primera semana y 6 horas la segunda semana
+48 horas totales, distribuidas en 7 horas la primera semana y 5 horas la segunda semana
 
 |**Semana**|**Duración**|**Actividad**|
 | :- | :- | :- |
-| 1 | 1h | Revisar codelabs/tutoriales |
+| 1 | 3h | Revisar codelabs/tutoriales |
 | 1 | 2h | Configurar emuladores Lollipop (API-22), Marshmallow (API-23), Nougat (API-25), Oreo (API-27), Pie (API-28) y Tiramisu (API-33) |
 | 2 | 2h | Ejecutar pruebas E2E manuales para las historias de usuario del sprint. Nota: cada ingeniero de pruebas utilizará un emulador diferente para garantizar pruebas de fragmentación en 4 versiones diferentes |
 | 2 | 1h | Implementar pruebas E2E para las historias de usuario del sprint |
 | 2 | 2h | Ejecutar pruebas E2E para las historias de usuario del sprint |
-| 2 | 1h | Analizar y dcoumentar resultados de las pruebas |
+| 2 | 1h | Ejecutar perfilamiento de la aplicación |
+| 2 | 1h | Analizar y documentar resultados de las pruebas |
