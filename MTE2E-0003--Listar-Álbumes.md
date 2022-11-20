@@ -65,7 +65,9 @@ N/A
 
 | Nexus 4              |  Pixel 5                    |
 | :- | :- |
-|<img width="293" alt="Nexus4_LIstColeccionista" src="https://user-images.githubusercontent.com/98658496/202928941-fd2bef9b-0229-4337-86ed-fdfb3732e9bc.png">|<img width="261" alt="Pixel_ColeccionistaList" src="https://user-images.githubusercontent.com/98658496/202928948-b36da493-53fb-4ccc-be16-1dd65eadfde6.png">|
+|<img width="299" alt="Nexus_listsAlbum" src="https://user-images.githubusercontent.com/98658496/202929123-0ba5e025-afcb-4fe6-95a4-44be93883e8b.png">|<img width="277" alt="Pixel_ListAlbum" src="https://user-images.githubusercontent.com/98658496/202929145-ed8cb982-9868-4239-92e8-ba45018c9a30.png">|
+
+
 
 
 
