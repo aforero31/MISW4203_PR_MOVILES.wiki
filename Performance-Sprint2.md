@@ -26,7 +26,7 @@ Para el caso de la utilización de la memoria, se presenta su mayor utilización
 
 CPU
 
-![CPUAlbumes](https://user-images.githubusercontent.com/99229818/202932544-58420b08-f977-45f3-805c-5b594611a19d.PNG)
+![CPUAlbumes](https://user-images.githubusercontent.com/99229818/202932643-51639bd8-ade3-46c6-846c-fea78d505d13.PNG)
 
 Memoria
 
