@@ -51,11 +51,11 @@ N/A
 
 ### Resultados
 * Al ingresar a la funcionalidad de álbumes se evidencia que se muestra el listado de registros presentados por el back.
-* La información se presenta conforme a lo estipulado: Imagen, nombre del álbum, artista.
+* La información se presenta conforme a lo estipulado: Nombre del coleccionista ordenado alfabéticamente.
 * Al dar clic sobre cualquier elemento de uno de los registros se evidencia que se redirige a una nueva funcionalidad.
 
 ### Defectos
-* Se observa un imagen de componente de carga detrás de los registros presentados en el sistema.
+* No se presenta imagen en la lista de coleccionistas por cada registro de coleccionista.
 * No se evidencia la caja de texto de búsqueda conforme a lo definido en la HU.
 
 ### Mejoras
@@ -65,7 +65,9 @@ N/A
 
 | Nexus 4              |  Pixel 5                    |
 | :- | :- |
-|<img width="295" alt="Nexus_ListArtist" src="https://user-images.githubusercontent.com/98658496/200203274-c49da9f2-496c-4e31-9afa-19613b896d48.png">|<img width="278" alt="Pixel_ListArtist" src="https://user-images.githubusercontent.com/98658496/200203306-a0befdeb-65e7-4fa9-a056-3f4e58abe1c6.png">|
+|<img width="293" alt="Nexus4_LIstColeccionista" src="https://user-images.githubusercontent.com/98658496/202928941-fd2bef9b-0229-4337-86ed-fdfb3732e9bc.png">|<img width="261" alt="Pixel_ColeccionistaList" src="https://user-images.githubusercontent.com/98658496/202928948-b36da493-53fb-4ccc-be16-1dd65eadfde6.png">|
+
+
 
 
 
