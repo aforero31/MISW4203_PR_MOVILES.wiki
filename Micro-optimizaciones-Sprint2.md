@@ -32,15 +32,22 @@ Para evitar crear referencias que se perderán en la siguiente iteración y que 
 Para evitar el bloqueo del hilo principal se implemento la librería de coroutines, esta permitirá a la aplicación comunicarse de forma asíncrona a la API, evitando así el bloqueo del hilo principal
 
 Aquí se muestra como se implementó para la funcionalidad de GetAlbums:
+
 NetworkAdapter
+
 ![Corrutinas1](https://user-images.githubusercontent.com/99229818/202930114-d2805dd5-5209-4c68-be62-9fe68e2bae0b.png)
+
 Repository
+
 ![Corrutinas2](https://user-images.githubusercontent.com/99229818/202930125-e2c97c37-2323-47d9-be58-082f17a2865e.png)
+
 ViewModel
+
 ![Corrutinas3](https://user-images.githubusercontent.com/99229818/202930134-5f05e28c-467d-41b9-ad8c-5343c6a3276d.png)
 
 ## Optimizaciones de performace con la herramienta Lint de Android
 
 Al usar la herramienta evidenciamos que había recursos no usados, los cuales por sugerencia de Lint fueron elminados
+
 ![Lint1](https://user-images.githubusercontent.com/99229818/202930241-181bc0ac-7264-4480-8ca2-ef96ab770f0d.png)
 ![Lint2](https://user-images.githubusercontent.com/99229818/202930245-9615ed92-bcd2-4a23-9cdb-fc26940df816.png)
