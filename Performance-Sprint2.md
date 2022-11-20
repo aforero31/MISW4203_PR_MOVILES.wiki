@@ -20,9 +20,9 @@ Para el caso de la utilización de la memoria, se presenta su mayor utilización
 
 ## Pixel 3a API 33
 
-### Flujo de consulta de Álbumes y detalle de álbum
+## Pruebas antes de micro-optimizaciones
 
-1. Pruebas antes de micro-optimizaciones
+1. Flujo de consulta de Álbumes y detalle de álbum
 
 CPU
 
@@ -37,11 +37,16 @@ Energía
 ![EnergyAlbumes](https://user-images.githubusercontent.com/99229818/202932555-3c00ecf4-9507-4cb3-ad24-65fdae416f4b.PNG)
 
 
+2. Flujo de consulta de Artistas y detalle de artista
 
+
+CPU
 ![image](https://user-images.githubusercontent.com/99229818/202932809-f590d375-29f0-4f17-8219-3d4d2cd9ea55.png)
 
+Memoria
 ![image](https://user-images.githubusercontent.com/99229818/202932756-3a52120b-a634-46ca-8e5a-89e2b63e50df.png)
 
+Energía
 ![image](https://user-images.githubusercontent.com/99229818/202932857-82155100-69fe-4fb6-9184-6bd3006d29d2.png)
 
 
