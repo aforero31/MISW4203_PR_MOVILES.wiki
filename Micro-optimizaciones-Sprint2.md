@@ -44,11 +44,11 @@ NetworkAdapter
 
 Repository
 
-![Corrutinas2](https://user-images.githubusercontent.com/99229818/202930125-e2c97c37-2323-47d9-be58-082f17a2865e.png)
+![Corrutinas2](https://user-images.githubusercontent.com/99229818/202930384-19ba0266-9aaf-4513-b4d1-2046951c8d03.png)
 
 ViewModel
 
-![Corrutinas3](https://user-images.githubusercontent.com/99229818/202930134-5f05e28c-467d-41b9-ad8c-5343c6a3276d.png)
+![Corrutinas3](https://user-images.githubusercontent.com/99229818/202930400-666df955-c036-4b2c-a106-270d11dae640.png)
 
 ## Optimizaciones de performace con la herramienta Lint de Android
 
