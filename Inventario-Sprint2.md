@@ -14,7 +14,7 @@
 | :- | :- | :- | :- | :- | :- | :- | :- | 
 | MTE2E-0013 | 20/11/2022 | Marlon Agón | Detallar Artista| E2E manuales | Funcional Positiva | Detallar artista | AP-1 |
 | MT2E2-0014 | 20/11/2022 | Cesar Solano | Detallar Artista | E2E manuales | Funcional Positiva | Detallar artista | AP-2 |
-| MT2E2-0015 | 20/11/2022 | Lucia Forero | Detallar Artista | E2E manuales | Funcional Positiva| Detallar artista | AP-3 |
+| [MT2E2-0015](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0015---Detallar-Artista) | 20/11/2022 | Lucia Forero | Detallar Artista | E2E manuales | Funcional Positiva| Detallar artista | AP-3 |
 | MTE2E-0016 | 20/11/2022 | Anderson Castiblanco | Detallar Artista| E2E manuales | Funcional Positiva| Detallar artista | AP-4 |
 | MTE2E-0017 | 20/11/2022 | Marlon Agón | Listar Coleccionistas | E2E manuales | Funcional Positiva| Listar coleccionistas | AP-1 |
 | MT2E2-0018 | 20/11/2022 | Cesar Solano | Listar Coleccionistas | E2E manuales | Funcional Positiva| Listar coleccionistas | AP-2 |
