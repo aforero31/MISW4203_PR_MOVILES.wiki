@@ -22,7 +22,7 @@
 | MTE2E-0020 | 20/11/2022 | Anderson Castiblanco | Listar Coleccionistas | E2E manuales | Funcional Positiva| Listar coleccionistas| AP-4 |
 | MTE2E-0021 | 20/11/2022 | Marlon Agón | Detallar Coleccionista | E2E manuales | Funcional Positiva | Detallar coleccionista | AP-1 |
 | MT2E2-0022 | 20/11/2022 | Cesar Solano | Detallar Coleccionista | E2E manuales | Funcional Positiva | Detallar coleccionista | AP-2 |
-| MT2E2-0023 | 20/11/2022 | Lucia Forero | Detallar Coleccionista | E2E manuales | Funcional Positiva| Detallar coleccionista | AP-3 |
+| [MT2E2-0023](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0023---Detallar-Coleccionista) | 20/11/2022 | Lucia Forero | Detallar Coleccionista | E2E manuales | Funcional Positiva| Detallar coleccionista | AP-3 |
 | MTE2E-0024 | 20/11/2022 | Anderson Castiblanco | Detallar Coleccionista | E2E manuales | Funcional Positiva| Detallar coleccionista | AP-4 |
 
 ## Escenarios de Pruebas Automatizadas
