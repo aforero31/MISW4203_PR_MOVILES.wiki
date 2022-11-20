@@ -1,4 +1,4 @@
-#Análisis de desempeño
+# Análisis de desempeño
 
 ## Dispositivo: Pixel 5 API 30
 
@@ -10,5 +10,8 @@ Se generó un test de reconocimiento con vídeo de 2 min. de duración en el cua
 
 De acuerdo a lo anterior, se observa que el porcentaje de utilización de CPU presenta su mayor pico con un valor de 17,9% después que se solicita presentar la información detallada de un álbum. Por lo demás la curva se mantienen en un rango que se mantiene entre el 10 y 12%.
 
+<img width="878" alt="RendimientoCPU" src="https://user-images.githubusercontent.com/98658496/202931536-cac775a2-48c8-4454-9d26-b36090a1117c.png">
+
 Para el caso de la utilización de la memoria, se presenta su mayor utilización en la espera de visualizar el detalle del artista con un consumo de casi 180K. Para los demás eventos se mantiene constante entre los 120 y 160K.
 
+<img width="1120" alt="RendimientoMemoria" src="https://user-images.githubusercontent.com/98658496/202931436-406f03e7-fd0a-4186-9f85-068bfd25ba2e.png">
