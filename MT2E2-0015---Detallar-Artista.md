@@ -1,8 +1,8 @@
 # Detallar Artista
 
 ## Dispositivos: 
-* Pixel C API 25
-* Pixel 6 Pro API 32
+* Nexus 4 API 23
+* Pixel 5 API 30
 
 ## Detallar Artista
 
@@ -20,6 +20,8 @@
 
 ### Pantallazos
 
-| Pixel C API 25              |  Pixel 6 Pro API 32                    |
+| Nexus 4 API 23              |  Pixel 5 API 30                    |
 | :- | :- |
-|<img width="366" alt="PixelC_ListAlbum" src="https://user-images.githubusercontent.com/98658496/200218223-7fe2784c-3d54-476e-82f8-41c9ec6e73af.png">|<img width="269" alt="Pixel6_listAlbum" src="https://user-images.githubusercontent.com/98658496/200218252-5611dc62-37a2-4caf-9e49-7dd28f532bea.png">|
+| <img width="295" alt="Nexus4_DetailArtist" src="https://user-images.githubusercontent.com/98658496/202927865-c64cfb99-9e77-46ae-94a1-d814ee117250.png">    |  <img width="278" alt="Pixel_ListArtist" src="https://user-images.githubusercontent.com/98658496/202928153-e9b53b4e-cfa8-4aa1-b3a1-dab38bcf6611.png">   |
+
+
