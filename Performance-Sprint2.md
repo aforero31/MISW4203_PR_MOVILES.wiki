@@ -58,5 +58,10 @@ Energía
 ![image](https://user-images.githubusercontent.com/99229818/202932995-708bb9b7-9cd8-4a46-88c9-95ca96629da1.png)
 
 
+Ciclo2
+![image](https://user-images.githubusercontent.com/99229818/202933294-79df709d-f6ac-4085-b098-bd43230660dc.png)
+![image](https://user-images.githubusercontent.com/99229818/202933356-8c031f9a-1f47-493c-837b-be9b866f4745.png)
+![image](https://user-images.githubusercontent.com/99229818/202933406-e3ab47d9-3bff-4cc6-86ca-727d3d6a45e0.png)
+
 
 
