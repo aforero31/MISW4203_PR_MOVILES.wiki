@@ -41,19 +41,29 @@ Energía
 
 
 CPU
+
 ![image](https://user-images.githubusercontent.com/99229818/202932809-f590d375-29f0-4f17-8219-3d4d2cd9ea55.png)
 
 Memoria
+
 ![image](https://user-images.githubusercontent.com/99229818/202932756-3a52120b-a634-46ca-8e5a-89e2b63e50df.png)
 
 Energía
+
 ![image](https://user-images.githubusercontent.com/99229818/202932857-82155100-69fe-4fb6-9184-6bd3006d29d2.png)
 
+3. Flujo de consulta de Coleccionistas y detalle de coleccionista
 
+
+CPU
 
 ![image](https://user-images.githubusercontent.com/99229818/202932948-d58b62e6-756d-4f7a-a49b-684d0313e7b2.png)
 
+Memoria
+
 ![image](https://user-images.githubusercontent.com/99229818/202932966-0b5369e7-a48a-4a08-8b7c-a339f638bc2a.png)
+
+Energía
 
 ![image](https://user-images.githubusercontent.com/99229818/202932995-708bb9b7-9cd8-4a46-88c9-95ca96629da1.png)
 
