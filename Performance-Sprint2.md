@@ -74,4 +74,11 @@ Ciclo2
 ![image](https://user-images.githubusercontent.com/99229818/202933406-e3ab47d9-3bff-4cc6-86ca-727d3d6a45e0.png)
 
 
+![image](https://user-images.githubusercontent.com/99229818/202933554-8a74afa9-0b80-450d-9e7b-f27fb4d43eaf.png)
+![image](https://user-images.githubusercontent.com/99229818/202933584-970622df-4709-46a5-8f41-9aaeee38f154.png)
+![image](https://user-images.githubusercontent.com/99229818/202933630-78800e5a-bc65-40a9-818c-607998a797ea.png)
+
+
+
+
 
