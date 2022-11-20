@@ -22,6 +22,6 @@
 
 | Nexus 4 API 23              |  Pixel 5 API 30                    |
 | :- | :- |
-| <img width="295" alt="Nexus4_DetailArtist" src="https://user-images.githubusercontent.com/98658496/202927865-c64cfb99-9e77-46ae-94a1-d814ee117250.png">    |  <img width="278" alt="Pixel_ListArtist" src="https://user-images.githubusercontent.com/98658496/202928153-e9b53b4e-cfa8-4aa1-b3a1-dab38bcf6611.png">   |
+| <img width="295" alt="Nexus4_DetailArtist" src="https://user-images.githubusercontent.com/98658496/202927865-c64cfb99-9e77-46ae-94a1-d814ee117250.png">    |  <img width="268" alt="Pixel_DetailArtist" src="https://user-images.githubusercontent.com/98658496/202928198-ccd39ff1-65d9-466e-9992-1c1aee232384.png">   |
 
 
