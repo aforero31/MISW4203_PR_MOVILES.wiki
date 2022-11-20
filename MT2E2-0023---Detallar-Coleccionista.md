@@ -15,6 +15,7 @@
 
 ### Defectos
 * La información de tarjeta del álbum no presenta toda la información inicialmente definida: No debería mostrar el Id del álbum sino el nombre. No se encuentra el artista y la calificación.
+* Para la API 23, se observa que esta no se ejecuta. Al ingresar a la opción la aplicación se cierra inesperadamente.
 
 ### Mejoras
 * Implementar interfaz de usuario con estilos de acuerdo a lo diseñado.
