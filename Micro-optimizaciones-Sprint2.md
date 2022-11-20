@@ -1,6 +1,10 @@
 # Micro-optimizaciones
 
-## Anderson
+## Micro-optimización: Overdraw
+Poner valores de _null_ para el _background_ de los _layout_ con el fin de no pintar de nuevo el mismo fondo blanco en varios layouts.
+
+Se observa el siguiente comportamiento en la forma en la que se "pinta" la UI:
+
 
 ...
 
