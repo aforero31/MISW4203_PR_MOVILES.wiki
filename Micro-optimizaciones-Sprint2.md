@@ -54,5 +54,6 @@ ViewModel
 
 Al usar la herramienta evidenciamos que había recursos no usados, los cuales por sugerencia de Lint fueron elminados
 
-![Lint1](https://user-images.githubusercontent.com/99229818/202930241-181bc0ac-7264-4480-8ca2-ef96ab770f0d.png)
-![Lint2](https://user-images.githubusercontent.com/99229818/202930245-9615ed92-bcd2-4a23-9cdb-fc26940df816.png)
+![Lint1](https://user-images.githubusercontent.com/99229818/202930444-69171884-289f-4ebf-976b-1038e139f4a2.png)
+![Lint2](https://user-images.githubusercontent.com/99229818/202930449-3d158364-0568-4c21-8776-ee544b28d687.png)
+
