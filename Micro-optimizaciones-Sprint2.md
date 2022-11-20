@@ -40,7 +40,7 @@ Aquí se muestra como se implementó para la funcionalidad de GetAlbums:
 
 NetworkAdapter
 
-![Corrutinas1](https://user-images.githubusercontent.com/99229818/202930114-d2805dd5-5209-4c68-be62-9fe68e2bae0b.png)
+![Corrutinas1](https://user-images.githubusercontent.com/99229818/202930354-bc13027c-4e4c-4654-a6a3-e09e7fbe7c15.png)
 
 Repository
 
