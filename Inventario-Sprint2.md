@@ -29,7 +29,7 @@
 
 | ID | Fecha | Tester | Funcionalidad | Técnica| Tipo | Nombre Escenario | Ambiente Pruebas | 
 | :- | :- | :- | :- | :- | :- | :- | :- | 
-| ATE2E-0013 | 20/11/2022 | Marlon Agón | Detallar Artista| E2E automatizadas Espresso | Funcional Positiva | Detallar artista | AP-1 |
+| [ATE2E-0013](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 20/11/2022 | Marlon Agón | Detallar Artista| E2E automatizadas Espresso | Funcional Positiva | Detallar artista | AP-1 |
 | AT2E2-0014 | 20/11/2022 | Cesar Solano | Detallar Artista | E2E automatizadas Espresso | Funcional Positiva | Detallar artista | AP-2 |
 | AT2E2-0015 | 20/11/2022 | Lucia Forero | Detallar Artista | E2E automatizadas Espresso | Funcional Positiva| Detallar artista | AP-3 |
 | ATE2E-0016 | 20/11/2022 | Anderson Castiblanco | Detallar Artista| E2E automatizadas Espresso | Funcional Positiva| Detallar artista | AP-4 |
