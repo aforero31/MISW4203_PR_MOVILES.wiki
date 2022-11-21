@@ -31,6 +31,15 @@ https://user-images.githubusercontent.com/98658496/202935237-e5334715-710a-49ee-
 Esta prueba de reconocimiento no se completó en su totalidad. La aplicación cerró de manera inesperada al tratar de hacer la consulta del detalle de los coleccionistas. En este caso, como es el flujo que primero de ejecutó, la prueba no identificó los demás elementos que componen la App. En este caso se identificó solo 5 acciones para 1 actividad con 3 pantallas. 
 
 
+### Grafico de rastreo
+
+![mapaNexus5](https://user-images.githubusercontent.com/98658496/202936718-41c8be43-ce7e-42f7-bb18-65767553b7da.png)
+
+### Video
+
+https://user-images.githubusercontent.com/98658496/202936795-28ffcb81-bb4e-4e0d-8bd9-755a0eb2ec11.mp4
+
+
 
 
 
