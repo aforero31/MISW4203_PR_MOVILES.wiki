@@ -3,7 +3,7 @@
 Se realiza la construcción de los scripts para ejecutar en Espresso, sin embargo, se observa errores en la ejecución de los mismos.
 
 
-Se procede de la misma forma a implementar pruebas de reconocimiento desde al funcionalidad de Firebasee, la cual se observan los siguientes resultados: 
+Se procede de la misma forma a implementar pruebas de reconocimiento desde al funcionalidad de Firebase, la cual se observan los siguientes resultados: 
 
 ### Dispositivo: Pixel 5 API 30
 
@@ -14,4 +14,10 @@ La aplicación generó una prueba de reconocimiento con un tiempo de duración d
 ### Gráfico de rastreo originado
 
 ![web-build_20221120_s205_redfin-30-en_US-portrait_artifacts_output_sitemap](https://user-images.githubusercontent.com/98658496/202934957-44728806-34ed-4f20-bd8e-e6e0c25db77d.png)
+
+### Resultado del reconocimiento
+
+https://user-images.githubusercontent.com/98658496/202935237-e5334715-710a-49ee-a963-fa3641072ae3.mp4
+
+
 
