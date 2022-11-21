@@ -68,19 +68,48 @@ Energía
 ![image](https://user-images.githubusercontent.com/99229818/202932995-708bb9b7-9cd8-4a46-88c9-95ca96629da1.png)
 
 
-Ciclo2
+## Pruebas después de micro-optimizaciones
+### 1. Flujo de consulta de Álbumes y detalle de álbum
+
+CPU
+
 ![image](https://user-images.githubusercontent.com/99229818/202933294-79df709d-f6ac-4085-b098-bd43230660dc.png)
+
+Memoria
+
 ![image](https://user-images.githubusercontent.com/99229818/202933356-8c031f9a-1f47-493c-837b-be9b866f4745.png)
+
+Energía
+
 ![image](https://user-images.githubusercontent.com/99229818/202933406-e3ab47d9-3bff-4cc6-86ca-727d3d6a45e0.png)
 
+### 2. Flujo de consulta de Artistas y detalle de artista
+
+CPU
 
 ![image](https://user-images.githubusercontent.com/99229818/202933554-8a74afa9-0b80-450d-9e7b-f27fb4d43eaf.png)
+
+Memoria
+
 ![image](https://user-images.githubusercontent.com/99229818/202933584-970622df-4709-46a5-8f41-9aaeee38f154.png)
+
+Energía
+
 ![image](https://user-images.githubusercontent.com/99229818/202933630-78800e5a-bc65-40a9-818c-607998a797ea.png)
 
 
+### 3. Flujo de consulta de Coleccionistas y detalle de coleccionista
+
+CPU
+
 ![image](https://user-images.githubusercontent.com/99229818/202933700-a666be43-2b2b-4a14-88dc-91b6c73bf470.png)
+
+Memoria
+
 ![image](https://user-images.githubusercontent.com/99229818/202933728-4649a7f8-73bb-4a6c-bb55-caeef1921b4d.png)
+
+Energía
+
 ![image](https://user-images.githubusercontent.com/99229818/202933748-0656f063-99e8-4171-8d43-4b9d6cd0a680.png)
 
 
