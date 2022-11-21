@@ -1,5 +1,8 @@
 # Análisis de desempeño
 
+
+
+
 ## Dispositivo: Pixel 5 API 30
 
 Se realiza la prueba de reconocimiento desde Firebase con el fin de realizar un análisis general de la APK en un dispositivo externo a los empleados en la construcción de app, en este caso se toma el dispositivo por defecto: Pixel 5 API 30.
@@ -17,6 +20,12 @@ Para el caso de la utilización de la memoria, se presenta su mayor utilización
 <img width="1120" alt="RendimientoMemoria" src="https://user-images.githubusercontent.com/98658496/202931436-406f03e7-fd0a-4186-9f85-068bfd25ba2e.png">
 
 # Perfilamiento de App 
+
+### Análisis de los datos obtenidos
+
+* No se evidencia el impacto que tuvieron las micro-optimizaciones, se cree que puede deberse a la poca información que tiene la base de datos. La hipótesis es que, si hay una gran cantidad de datos los procesos mejorados podrían evidenciarse de mejor manera. Colocar el background en Null para algunas vistas no tuvo un efecto notorio en el desempeño
+* Lint sugirió pocas optimizaciones para el performance, y las que se aplicaron suprimían variables que necesitaba la aplicación para funcionar, hay que ahondar en ciertos issues que requerían de mas experiencia para solucionarlos ya que Lint no mostraba una sugerencia de optimización.
+* La implementación de coroutines tampoco tuvo un impacto importante en el desempeño, pero como en el primer punto creemos que se debe a la poca información que tiene la base de datos.
 
 ## Pixel 3a API 33
 
@@ -111,7 +120,6 @@ Memoria
 Energía
 
 ![image](https://user-images.githubusercontent.com/99229818/202933748-0656f063-99e8-4171-8d43-4b9d6cd0a680.png)
-
 
 
 
