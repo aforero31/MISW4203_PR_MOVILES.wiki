@@ -2,6 +2,7 @@
 
 Se realiza la construcción de los scripts para ejecutar en Espresso, sin embargo, se observa errores en la ejecución de los mismos.
 
+<img width="1120" alt="PruebasEspresso" src="https://user-images.githubusercontent.com/98658496/202935355-c1c089d0-3467-4b76-98c2-278e2d7ea313.png">
 
 Se procede de la misma forma a implementar pruebas de reconocimiento desde al funcionalidad de Firebase, la cual se observan los siguientes resultados: 
 
