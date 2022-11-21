@@ -1,0 +1,17 @@
+# Resultado pruebas automatizadas
+
+Se realiza la construcción de los scripts para ejecutar en Espresso, sin embargo, se observa errores en la ejecución de los mismos.
+
+
+Se procede de la misma forma a implementar pruebas de reconocimiento desde al funcionalidad de Firebasee, la cual se observan los siguientes resultados: 
+
+### Dispositivo: Pixel 5 API 30
+
+La aplicación generó una prueba de reconocimiento con un tiempo de duración de 1m 58 seg. El sistema identifica un total de 40 acciones para 1 actividad y 9 pantallas. 
+
+<img width="505" alt="RastreoPixel5" src="https://user-images.githubusercontent.com/98658496/202934789-9bcb8ece-8fcc-4164-9b9f-a561dcbac1d9.png">
+
+### Gráfico de rastreo originado
+
+![web-build_20221120_s205_redfin-30-en_US-portrait_artifacts_output_sitemap](https://user-images.githubusercontent.com/98658496/202934957-44728806-34ed-4f20-bd8e-e6e0c25db77d.png)
+
