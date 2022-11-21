@@ -1,4 +1,8 @@
-# Resultado pruebas automatizadas
+# Resultado pruebas automatizadas y reconocimiento
+
+[Pruebas automatizadas](#Pruebas-automatizadas)
+
+## Pruebas automatizadas
 
 Se realiza la construcción de los scripts para ejecutar en Espresso, sin embargo, se observa errores en la ejecución de los mismos.
 
@@ -19,6 +23,12 @@ La aplicación generó una prueba de reconocimiento con un tiempo de duración d
 ### Resultado del reconocimiento
 
 https://user-images.githubusercontent.com/98658496/202935237-e5334715-710a-49ee-a963-fa3641072ae3.mp4
+
+## Dispositivo Nexus 5 API 23
+
+Esta prueba de reconocimiento no se completó en su totalidad. La aplicación cerró de manera inesperada al tratar de hacer la consulta del detalle de los coleccionistas. En este caso, como es el flujo que primero de ejecutó, la prueba no identificó los demás elementos que componen la App. En este caso se identificó solo 5 acciones para 1 actividad con 3 pantallas. 
+
+
 
 
 
