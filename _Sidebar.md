@@ -27,7 +27,7 @@
 * [Inventario de Pruebas](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Inventario-Sprint2)
 * [Scripts Expresso](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Expresso-Sprint2)
 * [Reporte Defectos](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Defectos-Sprint2)
-* [Análisis Desempeño](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Performance-Sprint2)
+* [Análisis Desempeño y perfilamiento](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Performance-Sprint2)
 * [Micro optimizaciones](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Micro-optimizaciones-Sprint2)
 * [Retrospectiva](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Retrospectiva-Sprint2)
 
