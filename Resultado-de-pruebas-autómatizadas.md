@@ -35,7 +35,7 @@ Esta prueba de reconocimiento no se completó en su totalidad. La aplicación ce
 
 ![mapaNexus5](https://user-images.githubusercontent.com/98658496/202936718-41c8be43-ce7e-42f7-bb18-65767553b7da.png)
 
-### Video
+### Resultado reconocimiento
 
 https://user-images.githubusercontent.com/98658496/202936795-28ffcb81-bb4e-4e0d-8bd9-755a0eb2ec11.mp4
 
