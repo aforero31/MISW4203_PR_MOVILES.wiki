@@ -1,6 +1,7 @@
 # Resultado pruebas automatizadas y reconocimiento
 
-[Pruebas automatizadas](#Pruebas-automatizadas)
+* [Pruebas automatizadas](#Pruebas-automatizadas)
+* [Pruebas reconocimiento Pixel 5 API 30](#Pruebas-reconocimiento-Pixel-5-API-30)
 
 ## Pruebas automatizadas
 
@@ -8,9 +9,9 @@ Se realiza la construcción de los scripts para ejecutar en Espresso, sin embarg
 
 <img width="1120" alt="PruebasEspresso" src="https://user-images.githubusercontent.com/98658496/202935355-c1c089d0-3467-4b76-98c2-278e2d7ea313.png">
 
-Se procede de la misma forma a implementar pruebas de reconocimiento desde al funcionalidad de Firebase, la cual se observan los siguientes resultados: 
+## Pruebas reconocimiento Pixel 5 API 30
 
-### Dispositivo: Pixel 5 API 30
+Se procede de la misma forma a implementar pruebas de reconocimiento desde al funcionalidad de Firebase, la cual se observan los siguientes resultados: 
 
 La aplicación generó una prueba de reconocimiento con un tiempo de duración de 1m 58 seg. El sistema identifica un total de 40 acciones para 1 actividad y 9 pantallas. 
 
