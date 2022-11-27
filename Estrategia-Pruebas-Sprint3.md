@@ -21,7 +21,7 @@ Teniendo en cuenta el atributo de calidad facilidad de modificación, apoyando l
 * Ejecutar pruebas exploratorias con el fin de validar todas las funcionalidad implementandas hasta el 3er sprint.
 * Ejecutar pruebas de accesibilidad y usabilidad de la app.
 
-## Duración de la iteración (Sprint1)
+## Duración de la iteración (Sprint 3)
 * Inicio:        21/11/2022
 * Finalización:  04/12/2022
 
