@@ -2,9 +2,9 @@
 
 |Nombre|Vinilos Mobile|
 | :- | :- |
-|Versión | 1.1.0 |
+|Versión | 1.2.0 |
 |Descripción | Versión para dispositivos móviles de la aplicación Vinilos de la empresa The Software Design Company. Utiliza un API Rest ya implementada con las funcionalidades de la versión web de Vinilos. |
-| Funcionalidades | Durante el primer y segundo sprint de desarrollo de la aplicación se implementan las siguientes historias de usuario: Consultar catálogo de álbumes, Consultar información detallada de un album, Consultar el listado de artistas, Consultar información detallada de un artista, Consultar catálogo de coleccionistas y Consultar información detallada de un coleccionista |
+| Funcionalidades | Durante el tercer sprint se implementaran las HU de Crear álbum y de asociar track a un álbum existente.|
 
 
 ## Arquitectura
@@ -16,12 +16,14 @@ Teniendo en cuenta el atributo de calidad facilidad de modificación, apoyando l
 # Contexto de la estrategia de pruebas
 
 ## Objetivos
-* Ejecutar pruebas de extremo a extremo manuales de enfoque funcional positivo para validar y perfilar las HU implementadas en los sprints 1 y 2.
-* Ejecutar pruebas de extremo a extremo automatizadas de enfoque funcional positivo para validar las HU implementadas en los sprints 1 y 2.
+* Ejecutar pruebas de extremo a extremo manuales de enfoque funcional positivo para validar y perfilar las HU del tercer sprint.
+* Ejecutar pruebas de extremo a extremo automatizadas de enfoque funcional positivo para validar las HU implementadas en el tercer sprint.
+* Ejecutar pruebas exploratorias con el fin de validar todas las funcionalidad implementandas hasta el 3er sprint.
+* Ejecutar pruebas de accesibilidad y usabilidad de la app.
 
 ## Duración de la iteración (Sprint1)
-* Inicio:        07/11/2022
-* Finalización:  20/11/2022
+* Inicio:        21/11/2022
+* Finalización:  04/12/2022
 
 ## Presupuesto de Pruebas
 
