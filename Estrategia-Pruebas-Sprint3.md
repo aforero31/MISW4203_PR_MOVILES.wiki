@@ -18,7 +18,7 @@ Teniendo en cuenta el atributo de calidad facilidad de modificación, apoyando l
 ## Objetivos
 * Ejecutar pruebas de extremo a extremo manuales de enfoque funcional positivo para validar y perfilar las HU del tercer sprint.
 * Ejecutar pruebas de extremo a extremo automatizadas de enfoque funcional positivo para validar las HU implementadas en el tercer sprint.
-* Ejecutar pruebas exploratorias con el fin de validar todas las funcionalidad implementandas hasta el 3er sprint.
+* Ejecutar pruebas exploratorias con el fin de validar todas las funcionalidad implementadas hasta el 3er sprint.
 * Ejecutar pruebas de accesibilidad y usabilidad de la app.
 
 ## Duración de la iteración (Sprint 3)
