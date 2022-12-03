@@ -37,4 +37,4 @@
 | [AT2E2-0034](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 04/12/2022 | Cesar Solano | Sistema | Pruebas de Accesibilidad | Funcional Positiva | Test accesibilidad | AP-2 |
 | [AT2E2-0035](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 04/12/2022 | Lucia Forero | Sistema | Pruebas de Accesibilidad | Funcional Positiva| Test accesibilidad | AP-3 |
 | [ATE2E-0036](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 04/12/2022 | Anderson Castiblanco | Sistema | Pruebas de Accesibilidad | Funcional Positiva| Test accesibilidad | AP-4 |
-| [ATE2E-0037](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 04/12/2022 | Lucia Forero | Sistema | Pruebas de Reconocimiento | Funcional Positiva | Test Reconocimiento | Firebase |
+| [ATE2E-0037](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Pruebas_Reconocimiento) | 04/12/2022 | Lucia Forero | Sistema | Pruebas de Reconocimiento | Funcional Positiva | Test Reconocimiento | Firebase |
