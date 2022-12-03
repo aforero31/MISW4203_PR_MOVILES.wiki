@@ -33,5 +33,5 @@ Para los dos primeros sprints se implementan clases fragments, viewmodels, repos
 
 ## Diagrama de componentes
 
-![image](https://user-images.githubusercontent.com/98719877/205452688-9d73199d-e640-428c-98cb-a30d7a9a2409.png)
+![image](https://user-images.githubusercontent.com/98719877/205453004-83ee0583-271d-4678-90cf-94c0047bef24.png)
 
