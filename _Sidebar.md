@@ -30,6 +30,7 @@
 * [Análisis Desempeño y perfilamiento](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Performance-Sprint2)
 * [Micro optimizaciones](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Micro-optimizaciones-Sprint2)
 * [Retrospectiva](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Retrospectiva-Sprint2)
+* [Burn down chart - Reflexión estimación de velocidad](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Burndown-chart-sprint-2)
 
 ---------
 #### Sprint 3
