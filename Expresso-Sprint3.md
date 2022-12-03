@@ -26,7 +26,8 @@ public class Test7 {
         onView(withId(R.id.recordLabel)).perform(ViewActions.typeText("Geffen Records"));
         onView(allOf(withId(R.id.createAlbumBtn), withText("Crear Album"),isDisplayed())).perform(click());
     }
-}```
+}
+```
 
 ## Add Track E2E Test
 
