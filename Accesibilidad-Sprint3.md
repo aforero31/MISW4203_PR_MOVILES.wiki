@@ -45,3 +45,12 @@ Ajuste de texto - com.example.moviles_vinils_app_grupo_32:id/my_toolbar - Prueba
 * Ajuste de texto - com.example.moviles_vinils_app_grupo_32:id/createAlbumBtn - Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
 * Ajuste de texto - com.example.moviles_vinils_app_grupo_32:id/my_toolbar - Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+## Análisis con herramienta Lint
+
+Para completar nuestro análisis de accesibilidad el equipo decidió usar la herramienta Lint proporcionada por el IDE Android Studio. Esta herramienta ejecuta un análisis estático de código, y una de sus actividades es el análisis de accesibilidad
+
+Al ejecutar el análisis el resultado fue el siguiente
+
+![image](https://user-images.githubusercontent.com/99229818/205460330-c0ca6bee-35ce-49f2-9f3b-3dbf39d5b986.png)
+
