@@ -1,12 +1,12 @@
 # Burndown chart sprint 2
 
-En general durante las dos semanas se lleva una velocidad inferior a la esperada en el avance de todo el sprint. En este sprint frente al anterior .
-Lo ideal es distribudiur mejor el trabajo a lo largo de todo el sprint para no estar sobrecargados al final para cumplir.
+En general durante las dos semanas se lleva una velocidad inferior a la esperada en el avance de todo el sprint. En este sprint frente al anterior el trabajo estuvo menos cargado hacia el final de la segunda semana. Aunque se presentó una mejora, aún se debe trabajar en empezar a completar las tareas lo antes posible.
 
-<img width="605" alt="image" src="https://user-images.githubusercontent.com/98893623/205465622-eeddf6b3-daee-401e-852e-8ae1651162e0.png">
+<img width="605" alt="image" src="https://user-images.githubusercontent.com/98893623/205465734-d7d23485-8393-4324-ad08-a1e77553a83d.png">
+
 
 # Reflexión estimación de velocidad
 
-Como reflexión de la estimación de velocidad del primer sprint encontramos que los cálculos fueron muy aproximados a la realidad. Entregar entre los 4 miembros del equipo 3 HUs en el sprint 1 era una carga de trabajo que podíamos llevar, teniendo en cuenta que para todos los miembros del equipo el tema de programación para dispositivos móviles es nuevo.
+Como reflexión de la estimación de velocidad del segundo sprint encontramos que los cálculos fueron muy aproximados a la realidad. Mejoramos respecto al primer sprint en la velocidad de ejecución. En este sprint ayudó mucho la experiencia obtenida en el trabajo del sprint 1.
 
-La reflexión final de la velocidad estimada vs la velocidad real es que estabámos en capacidad de ejecutar a la velocidad estimada, sin embargo por temas de organización y ejecución, la mayor parte del trabajo se realizó en la segunda semana del sprint.
+La reflexión final de la velocidad estimada vs la velocidad real es que estabámos en capacidad de ejecutar a la velocidad estimada, sin embargo por temas de organización y ejecución, la mayor parte del trabajo se realizó en la segunda semana del sprint y aprovechamos la experiencia del primer sprint para avanzar más rápido.
