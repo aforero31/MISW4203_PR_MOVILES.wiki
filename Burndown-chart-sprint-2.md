@@ -1,6 +1,6 @@
-# Burndown chart sprint 1
+# Burndown chart sprint 2
 
-En general durante se lleva una velocidad inferior a la esperada en el avance de todo el sprint. Al final del sprint se hace un avance y esfuerzo importante que permite cumplir con todas las HUs comprometidas, aunque generando una alta carga de trabajo al final.
+En general durante las dos semanas se lleva una velocidad inferior a la esperada en el avance de todo el sprint. En este sprint frente al anterior .
 Lo ideal es distribudiur mejor el trabajo a lo largo de todo el sprint para no estar sobrecargados al final para cumplir.
 
 <img width="605" alt="image" src="https://user-images.githubusercontent.com/98893623/205465622-eeddf6b3-daee-401e-852e-8ae1651162e0.png">
