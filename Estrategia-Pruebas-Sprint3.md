@@ -6,13 +6,11 @@
 |Descripción | Versión para dispositivos móviles de la aplicación Vinilos de la empresa The Software Design Company. Utiliza un API Rest ya implementada con las funcionalidades de la versión web de Vinilos. |
 | Funcionalidades | Durante el tercer sprint se implementaran las HU de Crear álbum y de asociar track a un álbum existente.|
 
-
 ## Arquitectura
 
 Teniendo en cuenta el atributo de calidad facilidad de modificación, apoyando la separación de responsabilidades, la aplicación esta implementada siguiendo el patrón de arquitectura MVVM, además de los patrones Repository y Service Adapter, este último para encapsular la lógica relacionada con el API Rest.
 
-![image](https://user-images.githubusercontent.com/98719877/201435114-1b081d74-8970-45e2-b73a-b643101abd4e.png)
-
+![image](https://user-images.githubusercontent.com/98719877/205451408-4fa2a32e-29f7-4e51-a2e4-5883308d53e3.png)
 # Contexto de la estrategia de pruebas
 
 ## Objetivos
@@ -51,22 +49,26 @@ No aplica para este presupuesto.
 
 |**Técnica**|**Nivel**|**Tipo**|**Objetivo**|
 | :- | :- | :- | :- |
-|Pruebas E2E manuales | Sistema | Funcionales Positivas | 1 |
-|Pruebas E2E automatizadas - Espresso | Sistema | Funcionales Positivas | 2 |
+|Pruebas E2E Manuales | Sistema | Funcionales Positivas | 1 |
+|Pruebas E2E Automatizadas - Espresso | Sistema | Funcionales Positivas | 2 |
+|Pruebas de Reconocimiento | Sistema | Funcionales Positivas | 3 |
+|Pruebas Accesibilidad | Sistema | Funcionales Positivas | 4 |
 
 ## Distribución de Esfuerzo
 
-Durante el segundo sprint, la distribución de esfuerzo se enfoca en la ejecución de pruebas de nivel de sistema, priorizando pruebas de extremo a extremo, tanto manuales como automatizadas, directamente en los emuladores configurados en las máquinas de cada desarrollador.
+Durante el tercer sprint, la distribución de esfuerzo se enfoca en la ejecución de pruebas de nivel de sistema, priorizando pruebas de extremo a extremo, tanto manuales como automatizadas, asíc omo pruebas exploratorias y de accesibilidad.
 
 ### Distribución de horas por ingeniero
-48 horas totales, distribuidas en 7 horas la primera semana y 5 horas la segunda semana
+48 horas totales, distribuidas en 5 horas la primera semana y 6 horas la segunda semana
 
 |**Semana**|**Duración**|**Actividad**|
 | :- | :- | :- |
-| 1 | 3h | Revisar codelabs/tutoriales |
-| 1 | 2h | Configurar emuladores Lollipop (API-22), Marshmallow (API-23), Nougat (API-25), Oreo (API-27), Pie (API-28) y Tiramisu (API-33) |
-| 2 | 2h | Ejecutar pruebas E2E manuales para las historias de usuario del sprint. Nota: cada ingeniero de pruebas utilizará un emulador diferente para garantizar pruebas de fragmentación en 4 versiones diferentes |
-| 2 | 1h | Implementar pruebas E2E para las historias de usuario del sprint |
-| 2 | 2h | Ejecutar pruebas E2E para las historias de usuario del sprint |
+| 1 | 2h | Revisar codelabs/tutoriales |
+| 1 | 1h | Ejecutar pruebas E2E manuales para las historias de usuario del sprint. Nota: cada ingeniero de pruebas utilizará un emulador diferente para 
+garantizar pruebas de fragmentación en 4 versiones diferentes |
+| 1 | 1h | Implementar pruebas E2E para las historias de usuario del sprint |
+| 1 | 1h | Ejecutar pruebas E2E para las historias de usuario del sprint |
 | 2 | 1h | Ejecutar perfilamiento de la aplicación |
-| 2 | 1h | Analizar y documentar resultados de las pruebas |
+| 2 | 2h | Ejecutar pruebas de reconocimiento |
+| 2 | 1h | Ejecutar pruebas de accesibilidad|
+| 2 | 2h | Analizar y documentar resultados de las pruebas |
