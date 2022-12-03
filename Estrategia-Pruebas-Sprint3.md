@@ -29,10 +29,10 @@ Teniendo en cuenta el atributo de calidad facilidad de modificación, apoyando l
 
 |**Recurso**|**Experiencia**|**Disponibilidad**|
 | :- | :- | :- |
-|Ingeniero de Pruebas de SW - Marlon Agón | Ingeniero desarrollo backend con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 12h |
-|Ingeniero de Pruebas de SW - Cesar Solano | Ingeniero desarrollo backend con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 12h |
-|Ingeniero de Pruebas de SW - Ana Lucia Forero | Ingeniero desarrollo backend con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 12h |
-|Ingeniero de Pruebas de SW - Anderson Castiblanco | Ingeniero desarrollo full stack con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 12h |
+|Ingeniero de Pruebas de SW - Marlon Agón | Ingeniero desarrollo backend con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 11h |
+|Ingeniero de Pruebas de SW - Cesar Solano | Ingeniero desarrollo backend con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 11h |
+|Ingeniero de Pruebas de SW - Ana Lucia Forero | Ingeniero desarrollo backend con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 11h |
+|Ingeniero de Pruebas de SW - Anderson Castiblanco | Ingeniero desarrollo full stack con experiencia en pruebas unitarias y E2E automatizadas para aplicaciones web. | 11h |
 
 ### Recursos Computacionales
 |**Recurso**|**Características**|**Cantidad**|
@@ -59,7 +59,7 @@ No aplica para este presupuesto.
 Durante el tercer sprint, la distribución de esfuerzo se enfoca en la ejecución de pruebas de nivel de sistema, priorizando pruebas de extremo a extremo, tanto manuales como automatizadas, asíc omo pruebas exploratorias y de accesibilidad.
 
 ### Distribución de horas por ingeniero
-48 horas totales, distribuidas en 5 horas la primera semana y 6 horas la segunda semana
+44 horas totales, distribuidas en 5 horas la primera semana y 6 horas la segunda semana
 
 |**Semana**|**Duración**|**Actividad**|
 | :- | :- | :- |
