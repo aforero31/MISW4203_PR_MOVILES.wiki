@@ -46,6 +46,18 @@ Ajuste de texto - com.example.moviles_vinils_app_grupo_32:id/my_toolbar - Prueba
 
 * Ajuste de texto - com.example.moviles_vinils_app_grupo_32:id/my_toolbar - Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
+### Solución de incidencias de accesibilidad
+
+Para dar solución a las incidencias reportadas por la herramienta se realizarion los siguientes cambios
+
+* Cambiar a light el panel superior para que el flechas de retroceso tuvieran el suficiente contraste.
+* Hacer que la barra superior se dimensionara según el contenido y así permitir que el tamaño del texto pueda ser aumentado por el usuario.
+* Cambiar la foto con poco contraste del coleccionista.
+
+Se ejecutó nuevamente el análisis, que no arrojó sugerencias de accesibilidad en las pantallas
+
+![WhatsApp Image 2022-12-03 at 6 23 10 PM](https://user-images.githubusercontent.com/99229818/205466521-cc240692-f893-4a4c-ae7d-03b48b7393b5.jpeg)
+
 ## Análisis con herramienta Lint
 
 Para completar nuestro análisis de accesibilidad el equipo decidió usar la herramienta Lint proporcionada por el IDE Android Studio. Esta herramienta ejecuta un análisis estático de código, y una de sus actividades es el análisis de accesibilidad
@@ -53,4 +65,11 @@ Para completar nuestro análisis de accesibilidad el equipo decidió usar la her
 Al ejecutar el análisis el resultado fue el siguiente
 
 ![image](https://user-images.githubusercontent.com/99229818/205460330-c0ca6bee-35ce-49f2-9f3b-3dbf39d5b986.png)
+
+Se agregaron con el tag ```android:contentDescription``` la descripción de contenido sugerido por Lint. 
+
+al ejecutar de nuevo el análisis evidenciamos que no hay hallazgos de accesibilidad.
+
+![image](https://user-images.githubusercontent.com/99229818/205465646-9d7d65f8-a839-488d-8189-d1e69ef965a3.png)
+
 
