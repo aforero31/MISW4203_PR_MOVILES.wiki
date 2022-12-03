@@ -12,14 +12,14 @@
 
 | ID | Fecha | Tester | Funcionalidad | Técnica| Tipo | Nombre Escenario | Ambiente Pruebas | 
 | :- | :- | :- | :- | :- | :- | :- | :- | 
-| [MTE2E-0025](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0025---Detallar-Artista) | 04/12/2022 | Marlon Agón | Crear álbum| E2E manuales | Funcional Positiva | Detallar artista | AP-1 |
-| [MT2E2-0026](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0026---Detallar-Artista) | 04/12/2022 | Cesar Solano | Crear álbum | E2E manuales | Funcional Positiva | Detallar artista | AP-2 |
-| [MT2E2-0027](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0027---Detallar-Artista) | 04/12/2022 | Lucia Forero | Crear álbum | E2E manuales | Funcional Positiva| Detallar artista | AP-3 |
-| [MTE2E-0028](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0028---Detallar-Artista) | 04/12/2022 | Anderson Castiblanco | Crear álbum| E2E manuales | Funcional Positiva| Detallar artista | AP-4 |
-| [MTE2E-0029](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0029---Listar-Coleccionistas) | 04/12/2022 | Marlon Agón | Asociar track a álbum | E2E manuales | Funcional Positiva| Listar coleccionistas | AP-1 |
-| [MT2E2-0030](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0030---Listar-Coleccionistas) | 04/12/2022 | Cesar Solano | Asociar track a álbum | E2E manuales | Funcional Positiva| Listar coleccionistas | AP-2 |
-| [MT2E2-0031](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0031---Listar-Coleccionistas) | 04/12/2022 | Lucia Forero | Asociar track a álbum | E2E manuales | Funcional Positiva| Listar coleccionistas| AP-3 |
-| [MTE2E-0032](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0032---Listar-Coleccionistas) | 20/11/2022 | Anderson Castiblanco | Asociar track a álbum | E2E manuales | Funcional Positiva| Listar coleccionistas| AP-4 |
+| [MTE2E-0025](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0025---Detallar-Artista) | 04/12/2022 | Marlon Agón | Crear álbum | E2E manuales | Funcional Positiva | Crear álbum | AP-1 |
+| [MT2E2-0026](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0026---Detallar-Artista) | 04/12/2022 | Cesar Solano | Crear álbum | E2E manuales | Funcional Positiva | Crear álbum | AP-2 |
+| [MT2E2-0027](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0027---Detallar-Artista) | 04/12/2022 | Lucia Forero | Crear álbum | E2E manuales | Funcional Positiva| Crear álbum | AP-3 |
+| [MTE2E-0028](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0028---Detallar-Artista) | 04/12/2022 | Anderson Castiblanco | Crear álbum| E2E manuales | Funcional Positiva| Crear álbum | AP-4 |
+| [MTE2E-0029](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0029---Listar-Coleccionistas) | 04/12/2022 | Marlon Agón | Asociar track a álbum | E2E manuales | Funcional Positiva| Asociar track álbum | AP-1 |
+| [MT2E2-0030](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0030---Listar-Coleccionistas) | 04/12/2022 | Cesar Solano | Asociar track a álbum | E2E manuales | Funcional Positiva| Asociar track álbum | AP-2 |
+| [MT2E2-0031](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0031---Listar-Coleccionistas) | 04/12/2022 | Lucia Forero | Asociar track a álbum | E2E manuales | Funcional Positiva| Asociar track álbum | AP-3 |
+| [MTE2E-0032](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0032---Listar-Coleccionistas) | 20/11/2022 | Anderson Castiblanco | Asociar track a álbum | E2E manuales | Funcional Positiva| Asociar track álbum | AP-4 |
 
 ## Escenarios de Pruebas Automatizadas
 
@@ -29,7 +29,7 @@
 | [AT2E2-0026](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 04/12/2022 | Cesar Solano | Crear álbum | E2E automatizadas Espresso | Funcional Positiva | Detallar artista | AP-2 |
 | [AT2E2-0027](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 04/12/2022 | Lucia Forero | Crear álbum | E2E automatizadas Espresso | Funcional Positiva| Detallar artista | AP-3 |
 | [ATE2E-0028](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 04/12/2022 | Anderson Castiblanco | Crear álbum | E2E automatizadas Espresso | Funcional Positiva| Detallar artista | AP-4 |
-| [ATE2E-0029](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 20/11/2022 | Marlon Agón | Asociar track a álbum | E2E automatizadas Espresso | Funcional Positiva| Listar coleccionistas | AP-1 |
-| [AT2E2-0030](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 20/11/2022 | Cesar Solano | Asociar track a álbum | E2E automatizadas Espresso | Funcional Positiva| Listar coleccionistas | AP-2 |
-| [AT2E2-0031](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 20/11/2022 | Lucia Forero | Asociar track a álbum | E2E automatizadas Espresso | Funcional Positiva| Listar coleccionistas| AP-3 |
-| [ATE2E-0032](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 20/11/2022 | Anderson Castiblanco | Asociar track a álbum | E2E automatizadas Espresso | Funcional Positiva| Listar coleccionistas| AP-4 |
+| [ATE2E-0029](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 20/11/2022 | Marlon Agón | Asociar track a álbum | E2E automatizadas Espresso | Funcional Positiva| Asociar track álbum | AP-1 |
+| [AT2E2-0030](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 20/11/2022 | Cesar Solano | Asociar track a álbum | E2E automatizadas Espresso | Funcional Positiva| Asociar track álbum | AP-2 |
+| [AT2E2-0031](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 20/11/2022 | Lucia Forero | Asociar track a álbum | E2E automatizadas Espresso | Funcional Positiva| Asociar track álbum | AP-3 |
+| [ATE2E-0032](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Resultado-de-pruebas-aut%C3%B3matizadas) | 20/11/2022 | Anderson Castiblanco | Asociar track a álbum | E2E automatizadas Espresso | Funcional Positiva| Asociar track álbum | AP-4 |
