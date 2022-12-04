@@ -43,5 +43,5 @@
 * [Análisis Desempeño y perfilamiento](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Performance-Sprint3)
 * [Prácticas usadas para mejorar consumo de memoria y evitar ANRs](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Practicas-Sprint3)
 * [Micro optimizaciones](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Micro-optimizaciones-Sprint3)
-* [Pruebas Reconocimiento/Exploración](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Reconocimiento)
+* [Pruebas Reconocimiento/Exploración](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Pruebas_Reconocimiento)
 * [Revisión Accesibilidad](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Accesibilidad-Sprint3)
