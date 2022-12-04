@@ -1,3 +1,11 @@
+# Perfilamiento de App 
+
+### Análisis de los datos obtenidos
+
+* No se evidencia el impacto que tuvieron las micro-optimizaciones, se cree que puede deberse a la poca información que tiene la base de datos. La hipótesis es que, si hay una gran cantidad de datos los procesos mejorados podrían evidenciarse de mejor manera. Colocar el background en Null para algunas vistas no tuvo un efecto notorio en el desempeño
+* El mayor pico de energía y CPU, esta en el envío y recepción de información al API, pero no es un consumo alto como para considerarse un bug.
+* El consumo de memoria debería verse impactado ya que se implementó el guardado en caché de las consultas e imágenes, pero debido a la poca cantidad de información en la base de datos de la API, en el perfilamiento no se evidencia un gran cambio.
+
 ## ZTE 8030
 
 ### 1 .Flujo de crear álbum
