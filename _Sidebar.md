@@ -41,7 +41,7 @@
 * [Scripts Expresso](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Expresso-Sprint3)
 * [Reporte Defectos](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Defectos-Sprint3)
 * [Análisis Desempeño y perfilamiento](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Performance-Sprint3)
-* [Prácticas usadas para mejorar consumo de memoria y evitar ANRs](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Pr%C3%A1cticas-usadas-para-mejorar-consumo-de-memoria-y-evitar-ANRs)
+* [Prácticas usadas para mejorar consumo de memoria y evitar ANRs](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Pr%C3%A1cticas-usadas-para-mejorar-consumo-de-memoria-y-evitar-ANRs.)
 * [Micro optimizaciones](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Micro-optimizaciones-Sprint3)
 * [Pruebas Reconocimiento/Exploración](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Pruebas_Reconocimiento)
 * [Revisión Accesibilidad](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Accesibilidad-Sprint3)
