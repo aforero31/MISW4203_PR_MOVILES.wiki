@@ -1,8 +1,9 @@
 # Crear Álbum
 
 ## Dispositivos
-Pixel 5 - API 30
-Nexus One - API 27
+* Pixel 5 - API 30
+* Nexus One - API 27
+* Pixel C - API 30
 
 ## Resultados
 * Al ingresar a la opción Coleccionista/Crear Álbum se evidencia que lo dirige a un formulario para la creación de un nuevo registro.
