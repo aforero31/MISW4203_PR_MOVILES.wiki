@@ -1,4 +1,4 @@
-Entre las estrategias usadas para evitar ANRs, se implementó el uso de caché en las consultas de información. Además, se intentó usar coroutines para las solicitudes al api de las nuevas funcionalidades pero hubo dificultades en su implementación, por esto y por el corto tiempo del sprint se decidió no optar por su uso. 
+Entre las estrategias usadas para evitar ANRs, se implementó el uso de caché en las consultas de información. Además, se usaron coroutines para las solicitudes al api de las nuevas funcionalidades que creaban nuevos recursos en la API.
 
 ## Implementación de Cache consulta de información
 
@@ -58,5 +58,24 @@ fun bindImage(imgView: ImageView, cover: String?) {
 }
 ```
 
-## Implementación de corutinas para las nuevas funcionalidades de creación de recursos en la API
+## Implementación de corrutinas para las nuevas funcionalidades de creación de recursos en la API
 
+Las corrutinas se implementaron para las HUs de crear album y crear track asociado a album, que son requests de tipo POST a la API.
+
+Creación de album usando corrutinas. Las funciones que se ejecutan apartir de albumsRepository.createAlbum(album) son suspend functions:
+
+```
+    fun createAlbum( album: Album){
+        try {
+            viewModelScope.launch(Dispatchers.Default){
+                withContext(Dispatchers.IO){
+                    var newAlbum = albumsRepository.createAlbum(album)
+                    _newAlbum.postValue(newAlbum)
+                }
+            }
+        }
+        catch (e: Exception){
+            _eventNetworkError.value = true
+        }
+    }
+```
