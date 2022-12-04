@@ -29,3 +29,6 @@ fun bindImage(imgView: ImageView, cover: String?) {
 
 }
 ```
+
+## Eliminación de importaciones y declaraciones no usadas
+<img width="481" alt="image" src="https://user-images.githubusercontent.com/98893623/205468162-017b53db-5a38-4b26-b586-df5580480b09.png">
