@@ -40,7 +40,7 @@ public class Test7 {
 ```
 @LargeTest
 @RunWith(AndroidJUnit4.class)
-public class Test7 {
+public class Test8 {
 
     @Rule
     public ActivityScenarioRule<MainActivity> mActivityTestRule = new ActivityScenarioRule<>(MainActivity.class);
@@ -53,13 +53,31 @@ public class Test7 {
         ViewInteraction collectorBtn = onView(allOf(withId(R.id.button6), withText("Crear Album"),isDisplayed()));
         collectorBtn.perform(click());
 
-        onView(withId(R.id.textAlbumName)).perform(ViewActions.typeText("Appetite for Destruction"));
-        onView(withId(R.id.cover)).perform(ViewActions.typeText("https://en.wikipedia.org/wiki/File:GunsnRosesAppetiteforDestructionalbumcover.jpg"));
-        onView(withId(R.id.releaseDate)).perform(ViewActions.typeText("1987"));
-        onView(withId(R.id.description)).perform(ViewActions.typeText("Debut studio album by American hard rock band Guns N' Roses"));
-        onView(withId(R.id.genre)).perform(ViewActions.typeText("Hard Rock"));
-        onView(withId(R.id.recordLabel)).perform(ViewActions.typeText("Geffen Records"));
-        onView(allOf(withId(R.id.createAlbumBtn), withText("Crear Album"),isDisplayed())).perform(click());
+        onView(withId(R.id.trackName)).perform(clearText());
+        onView(withId(R.id.trackName)).perform(typeText("Welcome To The Jungle"));
+        onView(withId(R.id.trackMinutes)).perform(clearText());
+        onView(withId(R.id.trackMinutes)).perform(typeText("4"));
+        onView(withId(R.id.trackSeconds)).perform(clearText());
+        onView(withId(R.id.trackSeconds)).perform(typeText("32"));
+        onView(allOf(withId(R.id.addTrackBtn), withText("Agregar canción"),isDisplayed())).perform(click());
+
+        onView(withId(R.id.trackName)).perform(clearText());
+        onView(withId(R.id.trackName)).perform(typeText("Mr. Brownstone"));
+        onView(withId(R.id.trackMinutes)).perform(clearText());
+        onView(withId(R.id.trackMinutes)).perform(typeText("3"));
+        onView(withId(R.id.trackSeconds)).perform(clearText());
+        onView(withId(R.id.trackSeconds)).perform(typeText("45"));
+        onView(allOf(withId(R.id.addTrackBtn), withText("Agregar canción"),isDisplayed())).perform(click());
+
+        onView(withId(R.id.trackName)).perform(clearText());
+        onView(withId(R.id.trackName)).perform(typeText("Sweet Child O' Mine"));
+        onView(withId(R.id.trackMinutes)).perform(clearText());
+        onView(withId(R.id.trackMinutes)).perform(typeText("5"));
+        onView(withId(R.id.trackSeconds)).perform(clearText());
+        onView(withId(R.id.trackSeconds)).perform(typeText("54"));
+        onView(allOf(withId(R.id.addTrackBtn), withText("Agregar canción"),isDisplayed())).perform(click());
+
+        onView(allOf(withId(R.id.saveTracksBtn), withText("Guardar canciones"),isDisplayed())).perform(click());
     }
 }
 ```
