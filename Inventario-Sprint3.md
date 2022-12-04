@@ -16,10 +16,10 @@
 | [MT2E2-0026](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0025---CrearAlbum) | 04/12/2022 | Cesar Solano | Crear álbum | E2E manuales | Funcional Positiva | Crear álbum | AP-2 |
 | [MT2E2-0027](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0025---CrearAlbum) | 04/12/2022 | Lucia Forero | Crear álbum | E2E manuales | Funcional Positiva| Crear álbum | AP-3 |
 | [MTE2E-0028](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0025---CrearAlbum) | 04/12/2022 | Anderson Castiblanco | Crear álbum| E2E manuales | Funcional Positiva| Crear álbum | AP-4 |
-| [MTE2E-0029](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0029---Listar-Coleccionistas) | 04/12/2022 | Marlon Agón | Asociar track a álbum | E2E manuales | Funcional Positiva| Asociar track álbum | AP-1 |
-| [MT2E2-0030](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0030---Listar-Coleccionistas) | 04/12/2022 | Cesar Solano | Asociar track a álbum | E2E manuales | Funcional Positiva| Asociar track álbum | AP-2 |
-| [MT2E2-0031](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0031---Listar-Coleccionistas) | 04/12/2022 | Lucia Forero | Asociar track a álbum | E2E manuales | Funcional Positiva| Asociar track álbum | AP-3 |
-| [MTE2E-0032](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0032---Listar-Coleccionistas) | 04/12/2022 | Anderson Castiblanco | Asociar track a álbum | E2E manuales | Funcional Positiva| Asociar track álbum | AP-4 |
+| [MTE2E-0029](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0029---Asociar-track-con-%C3%A1lbum) | 04/12/2022 | Marlon Agón | Asociar track a álbum | E2E manuales | Funcional Positiva| Asociar track álbum | AP-1 |
+| [MT2E2-0030](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0029---Asociar-track-con-%C3%A1lbum) | 04/12/2022 | Cesar Solano | Asociar track a álbum | E2E manuales | Funcional Positiva| Asociar track álbum | AP-2 |
+| [MT2E2-0031](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0029---Asociar-track-con-%C3%A1lbum) | 04/12/2022 | Lucia Forero | Asociar track a álbum | E2E manuales | Funcional Positiva| Asociar track álbum | AP-3 |
+| [MTE2E-0032](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/MT2E2-0029---Asociar-track-con-%C3%A1lbum) | 04/12/2022 | Anderson Castiblanco | Asociar track a álbum | E2E manuales | Funcional Positiva| Asociar track álbum | AP-4 |
 
 ## Escenarios de Pruebas Automatizadas
 
