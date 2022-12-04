@@ -40,4 +40,7 @@ Nexus One - API 27
 <img width="268" alt="FormularioNexus" src="https://user-images.githubusercontent.com/98658496/205517327-5a72fd04-281d-424d-9fcc-3dd76009a2d9.png">
 <img width="260" alt="FormNexuxOne" src="https://user-images.githubusercontent.com/98658496/205517335-3f716dbe-2d03-48ea-9030-cfd6c3ad5262.png">
 
+* Pixel C 
+
+<img width="366" alt="PixelC-form" src="https://user-images.githubusercontent.com/98658496/205517673-7591d3cd-bd00-4dfd-8e5d-1b9002cc78b0.png">
 
