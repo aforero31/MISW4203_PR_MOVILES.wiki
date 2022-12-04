@@ -45,3 +45,4 @@
 * [Micro optimizaciones](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Micro-optimizaciones-Sprint3)
 * [Pruebas Reconocimiento/Exploración](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Pruebas_Reconocimiento)
 * [Revisión Accesibilidad](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Accesibilidad-Sprint3)
+* [Retrospectiva](https://github.com/aforero31/MISW4203_PR_MOVILES/wiki/Retrospectiva-Sprint3)
