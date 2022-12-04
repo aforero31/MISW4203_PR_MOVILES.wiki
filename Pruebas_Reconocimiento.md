@@ -4,8 +4,8 @@
 Firebase
 
 ## Dispositivo:
-[Reconocimiento Pixel 5, API 30](#pixel-5-api-30)
-[Reconocimiento Nexus 4, API 22](#pixel-5-api-30)
+* [Reconocimiento Pixel 5, API 30](#pixel-5-api-30)
+* [Reconocimiento Nexus 4, API 22](#nexus-4-api-22)
 
 
 ***
