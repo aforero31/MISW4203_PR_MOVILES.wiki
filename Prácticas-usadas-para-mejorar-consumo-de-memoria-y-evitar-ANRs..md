@@ -79,3 +79,24 @@ Creación de album usando corrutinas. Las funciones que se ejecutan apartir de a
         }
     }
 ```
+Creación de canciones (Tracks) usando corrutinas:
+```
+    fun saveAllTracks(){
+        try {
+            viewModelScope.launch(Dispatchers.Default){
+                withContext(Dispatchers.IO){
+                    var newTracks = tracksForNewAlbumLiveData.value?.let {tracksToAdd ->
+                        albumsRepository.addTracksToAlbum(_albumId ,
+                            tracksToAdd
+                        )
+                    }
+                    _tracksForNewAlbumLiveData.postValue(newTracks)
+                }
+            }
+        }
+        catch (e: Exception){
+            _eventNetworkError.value = true
+        }
+    }
+```
+
