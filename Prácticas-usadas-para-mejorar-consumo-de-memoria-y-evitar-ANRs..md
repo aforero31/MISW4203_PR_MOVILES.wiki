@@ -57,3 +57,6 @@ fun bindImage(imgView: ImageView, cover: String?) {
 
 }
 ```
+
+## Implementación de corutinas para las nuevas funcionalidades de creación de recursos en la API
+
