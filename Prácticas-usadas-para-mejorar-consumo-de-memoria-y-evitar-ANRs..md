@@ -62,7 +62,9 @@ fun bindImage(imgView: ImageView, cover: String?) {
 
 Las corrutinas se implementaron para las HUs de crear album y crear track asociado a album, que son requests de tipo POST a la API.
 
-Creación de album usando corrutinas. Las funciones que se ejecutan apartir de albumsRepository.createAlbum(album) son suspend functions:
+Las funciones que se ejecutan a partir de albumsRepository.createAlbum(album) y albumsRepository.addTracksToAlbum(_albumId, tracksToAdd) son suspend functions.
+
+Creación de un nuevo album usando corrutinas:
 
 ```
     fun createAlbum( album: Album){
