@@ -13,3 +13,7 @@ Tablero Miro: [Retrospectiva](https://miro.com/app/board/uXjVP9dwV3M=/)
 
 ![VtacionRetrospectiva](https://user-images.githubusercontent.com/98658496/205516001-a0d79f48-e7c9-4f8f-a05b-01e7b814bbaa.png)
 
+***
+## Compromisos y acuerdos
+
+![Compromisos](https://user-images.githubusercontent.com/98658496/205516325-3063210a-c78b-45ab-91f3-18159e5cdace.png)
