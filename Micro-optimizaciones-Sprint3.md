@@ -34,4 +34,5 @@ fun bindImage(imgView: ImageView, cover: String?) {
 <img width="481" alt="image" src="https://user-images.githubusercontent.com/98893623/205468162-017b53db-5a38-4b26-b586-df5580480b09.png">
 <img width="481" alt="image" src="https://user-images.githubusercontent.com/98893623/205468178-0b0eee09-aa0a-4433-86e1-ac39c627cd3a.png">
 <img width="610" alt="image" src="https://user-images.githubusercontent.com/98893623/205468189-a0228bf1-6e44-4586-8890-43fa309d196a.png">
+<img width="324" alt="image" src="https://user-images.githubusercontent.com/98893623/205468302-2d09882d-10c7-4cf6-95ef-126aa1f83903.png">
 
